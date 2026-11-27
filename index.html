@@ -1,49 +1,12 @@
-<!doctype html>
-<html lang="bn">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Voice of Dimla | সত্যের পথে, মানুষের পাশে</title>
-<style>
-:root{--navy:#102c50;--red:#d92332;--ink:#172033;--muted:#667085;--paper:#f4f6fa}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Noto Sans Bengali",sans-serif;background:var(--paper);color:var(--ink)}
-header{background:var(--navy);color:white;padding:22px max(5%,calc((100% - 1100px)/2))}
-.brand{display:flex;align-items:center;gap:13px}.mark{background:var(--red);padding:12px;border-radius:10px;font-size:25px}
-h1{font-size:clamp(22px,4vw,34px);margin:0;letter-spacing:.5px}.tag{margin:4px 0 0;color:#d9e7f5}
-nav{display:flex;gap:20px;flex-wrap:wrap;margin-top:22px}nav a{color:white;text-decoration:none;font-weight:600}
-nav a:hover{color:#ffccd1}.ticker{background:var(--red);color:white;padding:10px 5%;font-weight:700}
-main{max-width:1100px;margin:28px auto;padding:0 18px}.hero{background:white;border-radius:16px;overflow:hidden;display:grid;grid-template-columns:1.15fr 1fr;box-shadow:0 5px 22px #17203312}
-.hero-art{min-height:280px;background:linear-gradient(135deg,#164b72,#6ca5b4);display:grid;place-items:center;color:white;text-align:center;padding:25px;font-size:clamp(25px,5vw,42px);font-weight:800}
-.hero-copy{padding:30px}.taglabel{color:var(--red);font-weight:800;font-size:13px}.hero h2{font-size:27px;line-height:1.4}.muted{color:var(--muted);font-size:14px}
-.section-title{border-left:5px solid var(--red);padding-left:12px;margin:32px 0 16px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:white;padding:20px;border-radius:12px;box-shadow:0 3px 14px #1720330b}.card h3{margin:8px 0}.icon{font-size:25px}
-footer{margin-top:40px;background:var(--navy);color:white;text-align:center;padding:28px 16px}footer p{color:#d9e7f5}
-@media(max-width:700px){.hero{grid-template-columns:1fr}.hero-art{min-height:190px}.grid{grid-template-columns:1fr 1fr}.hero-copy{padding:22px}}
-@media(max-width:430px){.grid{grid-template-columns:1fr}nav{gap:12px}}
-</style>
-</head>
-<body>
-<header>
- <div class="brand"><div class="mark">📡</div><div><h1>VOICE OF DIMLA</h1><p class="tag">সত্যের পথে, মানুষের পাশে</p></div></div>
- <nav><a href="#">প্রচ্ছদ</a><a href="#local">স্থানীয়</a><a href="#national">জাতীয়</a><a href="#education">শিক্ষা</a><a href="#sports">খেলাধুলা</a><a href="#contact">যোগাযোগ</a></nav>
-</header>
-<div class="ticker">সর্বশেষ সংবাদ&nbsp; | &nbsp; ডিমলা ও দেশের খবর জানতে চোখ রাখুন Voice of Dimla-তে</div>
-<main>
- <section class="hero">
-  <div class="hero-art">ডিমলার খবর<br>সবার আগে</div>
-  <div class="hero-copy"><div class="taglabel">প্রধান সংবাদ · নমুনা শিরোনাম</div><h2>ডিমলার মানুষের কথা ও এলাকার সংবাদ তুলে ধরবে Voice of Dimla</h2><p class="muted">এটি ওয়েবসাইটের প্রাথমিক নমুনা। প্রকাশের আগে এখানে যাচাই করা সংবাদ, ছবি, প্রতিবেদকের নাম ও প্রকাশের তারিখ যোগ করুন।</p></div>
- </section>
- <h2 class="section-title" id="local">সংবাদের বিভাগ</h2>
- <section class="grid">
-  <article class="card"><div class="icon">📍</div><h3>স্থানীয় সংবাদ</h3><p class="muted">ডিমলা ও আশপাশের এলাকার খবর।</p></article>
-  <article class="card" id="national"><div class="icon">🇧🇩</div><h3>জাতীয় সংবাদ</h3><p class="muted">দেশের গুরুত্বপূর্ণ খবর ও আপডেট।</p></article>
-  <article class="card" id="education"><div class="icon">🎓</div><h3>শিক্ষা</h3><p class="muted">শিক্ষাপ্রতিষ্ঠান ও শিক্ষাবিষয়ক সংবাদ।</p></article>
-  <article class="card" id="sports"><div class="icon">🏆</div><h3>খেলাধুলা</h3><p class="muted">স্থানীয় ও জাতীয় ক্রীড়াঙ্গনের খবর।</p></article>
-  <article class="card"><div class="icon">🏛️</div><h3>রাজনীতি</h3><p class="muted">রাজনৈতিক খবর ও জনস্বার্থের বিষয়।</p></article>
-  <article class="card"><div class="icon">🎭</div><h3>বিনোদন</h3><p class="muted">সংস্কৃতি, বিনোদন ও অনুষ্ঠান।</p></article>
- </section>
- <h2 class="section-title" id="contact">যোগাযোগ</h2>
- <section class="card"><h3>আপনার সংবাদ বা মতামত পাঠান</h3><p class="muted">এখানে আপনার ইমেইল, ফেসবুক পেজের লিংক ও যোগাযোগের তথ্য যোগ করুন।</p><p><strong>Facebook:</strong> আপনার পেজের লিংক এখানে দিন</p></section>
-</main>
-<footer><strong>VOICE OF DIMLA</strong><p>সত্য প্রকাশে আমরা অঙ্গীকারবদ্ধ</p><small>© 2026 Voice of Dimla</small></footer>
-</body></html>
+<!DOCTYPE html><html lang="en-gb"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Voice of Dimla</title><meta name="generator" content="Publii Open-Source CMS for Static Site"><link rel="canonical" href="https://hamar-dimla12.github.io/Voice-of-Dimla/"><link rel="alternate" type="application/atom+xml" href="https://hamar-dimla12.github.io/Voice-of-Dimla/feed.xml" title="Voice of Dimla - RSS"><link rel="alternate" type="application/json" href="https://hamar-dimla12.github.io/Voice-of-Dimla/feed.json" title="Voice of Dimla - JSON"><meta property="og:title" content="Voice of Dimla"><meta property="og:site_name" content="Voice of Dimla"><meta property="og:description" content=""><meta property="og:url" content="https://hamar-dimla12.github.io/Voice-of-Dimla/"><meta property="og:type" content="website"><link rel="stylesheet" href="https://hamar-dimla12.github.io/Voice-of-Dimla/assets/css/style.css?v&#x3D;9b02a974ddb182516a41734026b76985"><script type="application/ld+json">{"@context":"http://schema.org","@type":"Organization","name":"Voice of Dimla","url":"https://hamar-dimla12.github.io/Voice-of-Dimla/"}</script><noscript><style>img[loading] {
+                    opacity: 1;
+                }</style></noscript></head><body class="home-template"><header class="top js-header"><a class="logo" href="https://hamar-dimla12.github.io/Voice-of-Dimla/">Voice of Dimla</a></header><main><div class="hero hero--noimage"><header class="hero__content"><div class="wrapper"><h1>Discover My Blogging Journey: Adventures, Travels, and Hobbies!</h1><p>Join me as I share captivating stories, travel experiences, and dive into the joys of my favorite hobbies.</p><p><a href="#" class="btn">Read more</a></p></div></header></div><div class="wrapper feed"><article class="feed__item feed__item--centered"><div class="feed__content"><header><div class="feed__meta"><a href="https://hamar-dimla12.github.io/Voice-of-Dimla/authors/sahed/" class="feed__author">Sahed</a> <time datetime="2026-11-27T19:53" class="feed__date">November 27, 2026</time></div><h2 class="feed__title"><a href="https://hamar-dimla12.github.io/Voice-of-Dimla/cek-jaaliyaati-maamlaay-saajaapraapt-aasaami-niilphaamaarir-haajrul-aattk/">&quot;চেক জালিয়াতি মামলায় সাজাপ্রাপ্ত আসামি নীলফামারির হাজরুল আটক&quot;।</a></h2></header><p>চেক জালিয়াতির মামলায় সাজাপ্রাপ্ত আসামি নীলফামারির হাজরুলকে আটক করেছে পুলিশ।" তারপর দ্বিতীয় লাইনে লিখতে পারো, "এ বিষয়ে তদন্ত চলছে। আটক মোহাম্মদ হাজারুল ইসলামের বয়স ৪২ বছর। তিনি নীলফামারী জেলার ডিমলা থানাধীন মদসাতনাই গ্রামের আজিজুল ইসলামের ছেলে। গোপন সংবাদের ভিত্তিতে ২৪ নভেম্বর ২০২৬ তারিখ রাত ১টা&hellip;</p><a href="https://hamar-dimla12.github.io/Voice-of-Dimla/cek-jaaliyaati-maamlaay-saajaapraapt-aasaami-niilphaamaarir-haajrul-aattk/" class="readmore feed__readmore">Continue reading...</a></div></article></div></main><footer class="footer"><div class="wrapper"><div class="footer__copyright">Powered by Publii</div><button id="backToTop" class="footer__bttop" aria-label="Back to top" title="Back to top"><svg width="20" height="20"><use xlink:href="https://hamar-dimla12.github.io/Voice-of-Dimla/assets/svg/svg-map.svg#toparrow"/></svg></button></div></footer><script defer="defer" src="https://hamar-dimla12.github.io/Voice-of-Dimla/assets/js/scripts.min.js?v&#x3D;548663b90e1600fd2c2dd54433d04b71"></script><script>window.publiiThemeMenuConfig={mobileMenuMode:'sidebar',animationSpeed:300,submenuWidth: 'auto',doubleClickTime:500,mobileMenuExpandableSubmenus:true,relatedContainerForOverlayMenuSelector:'.top'};</script><script>var images = document.querySelectorAll('img[loading]');
+        for (var i = 0; i < images.length; i++) {
+            if (images[i].complete) {
+                images[i].classList.add('is-loaded');
+            } else {
+                images[i].addEventListener('load', function () {
+                    this.classList.add('is-loaded');
+                }, false);
+            }
+        }</script></body></html>

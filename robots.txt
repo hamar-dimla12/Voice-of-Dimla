@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://hamar-dimla12.github.io/Voice-of-Dimla/sitemap.xml
