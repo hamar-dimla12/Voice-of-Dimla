@@ -11,6 +11,20 @@
     },
     "items": [
         {
+            "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/ddimlaar-srbshess-khbr/",
+            "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/ddimlaar-srbshess-khbr/",
+            "title": "ডিমলার সর্বশেষ খবর।",
+            "summary": "এটি Voice of Dimla-এর একটি পরীক্ষামূলক সংবাদ",
+            "content_html": "\n  <p>\n    এটি Voice of Dimla-এর একটি পরীক্ষামূলক সংবাদ\n  </p>",
+            "author": {
+                "name": "Sahed"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-11-28T18:28:56+06:00",
+            "date_modified": "2026-11-28T18:28:56+06:00"
+        },
+        {
             "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/cek-jaaliyaati-maamlaay-saajaapraapt-aasaami-niilphaamaarir-haajrul-aattk/",
             "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/cek-jaaliyaati-maamlaay-saajaapraapt-aasaami-niilphaamaarir-haajrul-aattk/",
             "title": "&quot;চেক জালিয়াতি মামলায় সাজাপ্রাপ্ত আসামি নীলফামারির হাজরুল আটক&quot;।",

@@ -3,12 +3,35 @@
     <title>Voice of Dimla</title>
     <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/feed.xml" rel="self" />
     <link href="https://hamar-dimla12.github.io/Voice-of-Dimla" />
-    <updated>2026-11-27T19:53:33+06:00</updated>
+    <updated>2026-11-28T18:28:56+06:00</updated>
     <author>
         <name>Sahed</name>
     </author>
     <id>https://hamar-dimla12.github.io/Voice-of-Dimla</id>
 
+    <entry>
+        <title>ডিমলার সর্বশেষ খবর।</title>
+        <author>
+            <name>Sahed</name>
+        </author>
+        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/ddimlaar-srbshess-khbr/"/>
+        <id>https://hamar-dimla12.github.io/Voice-of-Dimla/ddimlaar-srbshess-khbr/</id>
+
+        <updated>2026-11-28T18:28:56+06:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    এটি Voice of Dimla-এর একটি পরীক্ষামূলক সংবাদ
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                
+  <p>
+    এটি Voice of Dimla-এর একটি পরীক্ষামূলক সংবাদ
+  </p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>&quot;চেক জালিয়াতি মামলায় সাজাপ্রাপ্ত আসামি নীলফামারির হাজরুল আটক&quot;।</title>
         <author>
