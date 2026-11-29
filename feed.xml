@@ -3,12 +3,59 @@
     <title>Voice of Dimla</title>
     <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/feed.xml" rel="self" />
     <link href="https://hamar-dimla12.github.io/Voice-of-Dimla" />
-    <updated>2026-11-28T21:58:56+06:00</updated>
+    <updated>2026-11-29T07:27:47+06:00</updated>
     <author>
         <name>Sahed</name>
     </author>
     <id>https://hamar-dimla12.github.io/Voice-of-Dimla</id>
 
+    <entry>
+        <title>Porikkhamulok 3.0</title>
+        <author>
+            <name>Sahed</name>
+        </author>
+        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/"/>
+        <id>https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/</id>
+        <media:content url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/7/Voice-of-Dimla-News-Emblem-1.png" medium="image" />
+
+        <updated>2026-11-29T07:24:55+06:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/7/Voice-of-Dimla-News-Emblem-1.png" alt="" />
+                    Eta ekta porikkhamulok posst voice of dimlar
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/7/Voice-of-Dimla-News-Emblem-1.png" class="type:primaryImage" alt="" /></p>
+                <p>Eta ekta porikkhamulok posst voice of dimlar</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>dimla,bijoy chattor</title>
+        <author>
+            <name>Sahed</name>
+        </author>
+        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/"/>
+        <id>https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/</id>
+        <media:content url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/unnamed.jpg" medium="image" />
+            <category term="ডিমলা"/>
+
+        <updated>2026-11-28T22:26:40+06:00</updated>
+            <summary></summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/unnamed.jpg" class="type:primaryImage" alt="" /></p>
+                
+<div class="gallery-wrapper gallery-wrapper--wide"><div class="gallery" data-translation="Add images" data-columns="3" data-is-empty="false">
+<figure class="gallery__item"><a href="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/gallery/unnamed.jpg" data-size="192x144"><img loading="lazy" src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/gallery/unnamed-thumbnail.jpg" alt="" width="192" height="144"></a>
+<figcaption>bbbbb</figcaption>
+</figure>
+</div></div>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>ei muhurte post</title>
         <author>

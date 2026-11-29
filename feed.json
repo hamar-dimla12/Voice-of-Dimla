@@ -11,6 +11,36 @@
     },
     "items": [
         {
+            "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/",
+            "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/",
+            "title": "Porikkhamulok 3.0",
+            "summary": "Eta ekta porikkhamulok posst voice of dimlar",
+            "content_html": "<p>Eta ekta porikkhamulok posst voice of dimlar</p>",
+            "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/7/Voice-of-Dimla-News-Emblem-1.png",
+            "author": {
+                "name": "Sahed"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-11-29T07:24:55+06:00",
+            "date_modified": "2026-11-29T07:27:47+06:00"
+        },
+        {
+            "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/",
+            "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/",
+            "title": "dimla,bijoy chattor",
+            "content_html": "\n<div class=\"gallery-wrapper gallery-wrapper--wide\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"3\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/gallery/unnamed.jpg\" data-size=\"192x144\"><img loading=\"lazy\" src=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/gallery/unnamed-thumbnail.jpg\" alt=\"\" width=\"192\" height=\"144\"></a>\n<figcaption>bbbbb</figcaption>\n</figure>\n</div></div>",
+            "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/unnamed.jpg",
+            "author": {
+                "name": "Sahed"
+            },
+            "tags": [
+                   "ডিমলা"
+            ],
+            "date_published": "2026-11-28T22:26:40+06:00",
+            "date_modified": "2026-11-28T22:29:45+06:00"
+        },
+        {
             "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/",
             "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/",
             "title": "ei muhurte post",
