@@ -11,6 +11,28 @@
     },
     "items": [
         {
+            "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/",
+            "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/",
+            "title": "PORIKKHAMULOKK-0.4",
+            "summary": "🗣ASSALAMUWAIKUM followers.",
+            "content_html": "<p>🗣<span style=\"color: rgb(241, 196, 15);\">ASSALAMUWAIKUM</span> followers.</p>",
+            "author": {
+                "name": "Sahed"
+            },
+            "tags": [
+                   "সারাদেশ",
+                   "শিক্ষা",
+                   "রাজনীতি",
+                   "বিনোদন",
+                   "ডিমলা",
+                   "জাতীয়",
+                   "খেলাধুলা",
+                   "আন্তর্জাতিক"
+            ],
+            "date_published": "2026-12-05T19:13:53+06:00",
+            "date_modified": "2026-12-05T19:13:53+06:00"
+        },
+        {
             "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/",
             "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/",
             "title": "Porikkhamulok 3.0",

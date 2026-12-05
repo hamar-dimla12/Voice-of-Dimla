@@ -3,12 +3,40 @@
     <title>Voice of Dimla</title>
     <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/feed.xml" rel="self" />
     <link href="https://hamar-dimla12.github.io/Voice-of-Dimla" />
-    <updated>2026-11-29T07:27:47+06:00</updated>
+    <updated>2026-12-05T19:13:53+06:00</updated>
     <author>
         <name>Sahed</name>
     </author>
     <id>https://hamar-dimla12.github.io/Voice-of-Dimla</id>
 
+    <entry>
+        <title>PORIKKHAMULOKK-0.4</title>
+        <author>
+            <name>Sahed</name>
+        </author>
+        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/"/>
+        <id>https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/</id>
+            <category term="সারাদেশ"/>
+            <category term="শিক্ষা"/>
+            <category term="রাজনীতি"/>
+            <category term="বিনোদন"/>
+            <category term="ডিমলা"/>
+            <category term="জাতীয়"/>
+            <category term="খেলাধুলা"/>
+            <category term="আন্তর্জাতিক"/>
+
+        <updated>2026-12-05T19:13:53+06:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    🗣ASSALAMUWAIKUM followers.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>🗣<span style="color: rgb(241, 196, 15);">ASSALAMUWAIKUM</span> followers.</p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Porikkhamulok 3.0</title>
         <author>
