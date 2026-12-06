@@ -2,148 +2,77 @@
                     opacity: 1;
                 }</style></noscript><!DOCTYPE html><html><head><title>My Website</title><style>body {
             background-color: red;
-        }</style></head><body><h1>Welcome to our voice of DIMLA Website</h1></body></head></html><body class="author-template"><style>/* ==============================
-   VOICE OF DIMLA - BREAKING NEWS
-============================== */
-
-.breaking-bar {
-    display: flex;
-    align-items: center;
-    width: 100%;
-    overflow: hidden;
-    background: #d90000;
-    color: #ffffff;
-    font-family: Arial, sans-serif;
-    font-weight: bold;
-    box-sizing: border-box;
-    min-height: 44px;
+        }</style></head><body><h3>Welcome to our voice of DIMLA Website</h3></body></head></html><body class="author-template"><style>.breaking-bar {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #d90000;
+  color: white;
+  padding: 12px 0;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
 }
 
 .breaking-label {
-    background: #111111;
-    color: #ffffff;
-    padding: 12px 18px;
-    white-space: nowrap;
-    flex-shrink: 0;
-    z-index: 2;
-    position: relative;
-}
-
-.breaking-news-window {
-    flex: 1;
-    min-width: 0;
-    overflow: hidden;
+  background: #111;
+  padding: 12px 18px;
+  white-space: nowrap;
+  z-index: 1;
 }
 
 .breaking-text {
-    display: inline-block;
-    white-space: nowrap;
-    padding-left: 100%;
-    animation: vod-news-scroll 22s linear infinite;
-    font-size: 15px;
-    line-height: 44px;
+  white-space: nowrap;
+  padding-left: 100%;
+  animation: news-scroll 18s linear infinite;
 }
 
-.breaking-bar:hover .breaking-text {
-    animation-play-state: paused;
+@keyframes news-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-100%); }
 }
 
-@keyframes vod-news-scroll {
-    0% {
-        transform: translateX(0);
-    }
-    100% {
-        transform: translateX(-100%);
-    }
-}
-
-/* Reduced motion support */
 @media (prefers-reduced-motion: reduce) {
-    .breaking-text {
-        animation: none;
-        padding-left: 12px;
-    }
+  .breaking-text {
+    animation: none;
+    padding-left: 12px;
+  }
+}</style><div class="breaking-bar"><span class="breaking-label">ব্রেকিং নিউজ</span><div class="breaking-text">Voice of Dimla-তে আপনাকে স্বাগতম। Voice of Dimla, আপনাদের সবাইকে স্বাগতমে।</div></div><style>.vod-menu {
+  background: #b5121b;
+  padding: 12px 10px;
+  width: 100%;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
 }
-
-/* ==============================
-   VOICE OF DIMLA - NAVIGATION
-============================== */
-
-.vod-menu {
-    width: 100%;
-    background: #b5121b;
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
-
 .vod-menu ul {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    list-style: none;
-    padding: 0;
-    margin: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0;
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
-
-.vod-menu li {
-    padding: 0;
-    margin: 0;
-}
-
 .vod-menu li a {
-    display: block;
-    color: #ffffff;
-    text-decoration: none;
-    padding: 14px 20px;
-    font-size: 16px;
-    font-weight: bold;
-    transition: background 0.3s ease;
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 12px 18px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background .2s;
 }
-
-.vod-menu li a:hover,
-.vod-menu li a:focus {
-    background: #850b12;
-    border-radius: 4px;
-    color: #ffffff;
+.vod-menu li a:hover {
+  background: #850b12;
+  border-radius: 4px;
 }
-
-/* ==============================
-   MOBILE RESPONSIVE
-============================== */
-
-@media (max-width: 600px) {
-
-    .breaking-label {
-        padding: 10px 12px;
-        font-size: 13px;
-    }
-
-    .breaking-text {
-        font-size: 13px;
-        line-height: 40px;
-    }
-
-    .vod-menu ul {
-        justify-content: center;
-    }
-
-    .vod-menu li a {
-        padding: 11px 12px;
-        font-size: 14px;
-    }
-}
-
-/* ==============================
-   WEBSITE BACKGROUND
-============================== */
-
-html,
-body {
+@media(max-width:600px) {
+  .vod-menu li a {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+}</style><style>body {
     background-color: #fff0f0 !important;
-}</style><div class="breaking-bar"><span class="breaking-label">ব্রেকিং নিউজ</span><div class="breaking-news-window"><div class="breaking-text">Voice of Dimla-তে আপনাকে স্বাগতম। Voice of Dimla, আপনাদের সকলকে জানাই আন্তরিক শুভেচ্ছা।</div></div></div><nav class="vod-menu" aria-label="প্রধান মেনু"><ul><li><a href="/">হোম</a></li><li><a href="/tag/dimla/">ডিমলা</a></li><li><a href="/tag/jatiyo/">জাতীয়</a></li><li><a href="/tag/rajniti/">রাজনীতি</a></li><li><a href="/tag/binodon/">বিনোদন</a></li></ul></nav><header class="top js-header"><a class="logo" href="https://hamar-dimla12.github.io/Voice-of-Dimla/"><img src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/website/Voice-of-Dimla-News-Banner.png" alt="Voice of Dimla" width="2172" height="724"></a><nav class="navbar js-navbar" aria-label="Main"><button class="navbar__toggle js-toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false"><span class="navbar__toggle-box"><span class="navbar__toggle-inner">Menu</span></span></button><ul class="navbar__menu"><li><a href="https://hamar-dimla12.github.io/Voice-of-Dimla/tags/ddimlaa/" target="_self">Dimla</a></li><li><a href="https://hamar-dimla12.github.io/Voice-of-Dimla/tags/raajniiti/" target="_self">রাজনীতি</a></li><li><a href="https://hamar-dimla12.github.io/Voice-of-Dimla/tags/saaraadesh/" target="_self">সারাদেশ</a></li><li><a href="https://hamar-dimla12.github.io/Voice-of-Dimla/tags/khelaadhulaa/" target="_self">খেলাধুলা</a></li><li><a href="https://hamar-dimla12.github.io/Voice-of-Dimla/tags/binodn/" target="_self">বিনোদন</a></li><li><a href="https://hamar-dimla12.github.io/Voice-of-Dimla/tags/shikssaa/" target="_self">শিক্ষা</a></li></ul></nav><div class="search"><div class="search__overlay js-search-overlay"><div class="wrapper search__overlay-inner"><!DOCTYPE html><html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Top Search Bar</title><style>* {
+}</style><header class="top js-header"><a class="logo" href="https://hamar-dimla12.github.io/Voice-of-Dimla/"><img src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/website/Voice-of-Dimla-News-Banner.png" alt="Voice of Dimla" width="2172" height="724"></a><nav class="navbar js-navbar" aria-label="Main"><button class="navbar__toggle js-toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false"><span class="navbar__toggle-box"><span class="navbar__toggle-inner">Menu</span></span></button><ul class="navbar__menu"><li><a href="https://hamar-dimla12.github.io/Voice-of-Dimla/tags/ddimlaa/" target="_self">Dimla</a></li><li><a href="https://hamar-dimla12.github.io/Voice-of-Dimla/tags/raajniiti/" target="_self">রাজনীতি</a></li><li><a href="https://hamar-dimla12.github.io/Voice-of-Dimla/tags/saaraadesh/" target="_self">সারাদেশ</a></li><li><a href="https://hamar-dimla12.github.io/Voice-of-Dimla/tags/khelaadhulaa/" target="_self">খেলাধুলা</a></li><li><a href="https://hamar-dimla12.github.io/Voice-of-Dimla/tags/binodn/" target="_self">বিনোদন</a></li><li><a href="https://hamar-dimla12.github.io/Voice-of-Dimla/tags/shikssaa/" target="_self">শিক্ষা</a></li></ul></nav><div class="search"><div class="search__overlay js-search-overlay"><div class="wrapper search__overlay-inner"><!DOCTYPE html><html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Top Search Bar</title><style>* {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
