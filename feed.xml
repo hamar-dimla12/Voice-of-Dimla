@@ -3,12 +3,35 @@
     <title>Voice of Dimla</title>
     <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/feed.xml" rel="self" />
     <link href="https://hamar-dimla12.github.io/Voice-of-Dimla" />
-    <updated>2026-12-05T19:13:53+06:00</updated>
+    <updated>2026-12-11T13:30:45+06:00</updated>
     <author>
         <name>Sahed</name>
     </author>
     <id>https://hamar-dimla12.github.io/Voice-of-Dimla</id>
 
+    <entry>
+        <title>xmple0.5</title>
+        <author>
+            <name>Sahed</name>
+        </author>
+        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/"/>
+        <id>https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/</id>
+        <media:content url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed.jpg" medium="image" />
+
+        <updated>2026-12-11T13:30:45+06:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed.jpg" alt="" />
+                    this is a xmpl
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed.jpg" class="type:primaryImage" alt="" /></p>
+                <p>this is a xmpl<figure class="post__image"><img loading="lazy"  style="font-size: inherit;" src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed-2.jpg" alt="" width="281" height="211" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-xs.jpg 640w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-sm.jpg 768w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-md.jpg 1024w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-lg.jpg 1366w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-xl.jpg 1600w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-2xl.jpg 1920w"></figure>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>PORIKKHAMULOKK-0.4</title>
         <author>
