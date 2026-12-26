@@ -90,3 +90,17 @@ body.post-template .content__entry p {
 body.post-template a {
   --color:#174a7e;
 }
+
+
+/* Article HTML contains legacy nested body tags; use element-wide selectors */
+html, body { background:#f3f7fb !important; color:#202b38 !important; }
+.top, header.top, .navbar, .navbar__menu { background:#174a7e !important; }
+.navbar a, .navbar__menu a, .navbar__toggle { color:#fff !important; }
+.navbar a:hover, .navbar__menu a:hover { background:#102d4d !important; }
+.breaking-bar { background:#174a7e !important; color:#fff !important; }
+.breaking-label { background:#102d4d !important; color:#fff !important; }
+.vod-menu { background:#174a7e !important; }
+.vod-menu li a { color:#fff !important; }
+.post > .content, .post .hero, .post .content__footer, .post .content__nav { background:#fff !important; }
+.post .hero__content h1, .post .hero h1 { color:#142f4d !important; }
+.post .content__entry, .post .content__entry p { color:#263747 !important; }
