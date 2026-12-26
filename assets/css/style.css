@@ -31,3 +31,62 @@ html,body{background:var(--vod-bg);color:#202b38;font-family:Arial,"Noto Sans Be
 .footer{background:#102d4d;color:#fff}
 .footer a,.footer p{color:#fff}
 @media(max-width:700px){.post{margin:12px auto;padding:0 9px}.post .hero__content{padding:20px 15px 12px}.post .entry-wrapper{padding:18px 16px}.post .content__entry{font-size:17px;line-height:1.85}.post .hero__image img{max-height:420px}}
+
+
+/* FINAL OVERRIDE: keep every article page in Voice of Dimla blue/white theme */
+html, body.post-template, body.post-template main,
+body.post-template .post, body.post-template .content {
+  background-color:#f3f7fb !important;
+  color:#202b38 !important;
+}
+body.post-template .post > .content,
+body.post-template .post .hero,
+body.post-template .post .content__footer,
+body.post-template .post .content__nav {
+  background:#fff !important;
+}
+body.post-template .top,
+body.post-template .top.js-header,
+body.post-template header.top,
+body.post-template .navbar,
+body.post-template .navbar__menu {
+  background:#174a7e !important;
+}
+body.post-template .top .logo,
+body.post-template .top .logo img {
+  background:#fff !important;
+}
+body.post-template .navbar a,
+body.post-template .navbar__menu a,
+body.post-template .navbar__toggle {
+  color:#fff !important;
+}
+body.post-template .navbar a:hover,
+body.post-template .navbar__menu a:hover {
+  background:#102d4d !important;
+}
+body.post-template .breaking-bar {
+  background:#174a7e !important;
+  color:#fff !important;
+}
+body.post-template .breaking-label {
+  background:#102d4d !important;
+  color:#fff !important;
+}
+body.post-template .vod-menu {
+  background:#174a7e !important;
+}
+body.post-template .vod-menu li a {
+  color:#fff !important;
+}
+body.post-template .hero__content h1,
+body.post-template .hero h1 {
+  color:#142f4d !important;
+}
+body.post-template .content__entry,
+body.post-template .content__entry p {
+  color:#263747 !important;
+}
+body.post-template a {
+  --color:#174a7e;
+}
