@@ -104,3 +104,40 @@ html, body { background:#f3f7fb !important; color:#202b38 !important; }
 .post > .content, .post .hero, .post .content__footer, .post .content__nav { background:#fff !important; }
 .post .hero__content h1, .post .hero h1 { color:#142f4d !important; }
 .post .content__entry, .post .content__entry p { color:#263747 !important; }
+
+
+/* Voice of Dimla — red newspaper color theme */
+:root{
+  --vod-red:#c90019;
+  --vod-dark:#980014;
+  --vod-blue:#c90019;
+  --vod-bg:#f7f4f4;
+  --vod-border:#eadadd;
+  --color:#c90019;
+  --primary:#c90019;
+  --accent:#c90019;
+}
+a,.post .feed__author,.post .feed__date,.post .content__meta a,
+.post .content__share-button,.post .content__nav-link,.post .readmore{
+  color:#c90019 !important;
+}
+.top,header.top,.navbar,.navbar__menu,.breaking-bar,.vod-menu{
+  background:#c90019 !important;
+}
+.navbar a,.navbar__menu a,.navbar__toggle,.vod-menu li a,.breaking-bar{
+  color:#fff !important;
+}
+.navbar a:hover,.navbar__menu a:hover,.feed__readmore,.post .content__related .readmore{
+  background:#980014 !important;
+}
+.breaking-label{background:#790010 !important;color:#fff !important}
+.footer{background:#790010 !important}
+button,.button,.btn,[type=submit],.pagination a.is-active{
+  background-color:#c90019 !important;border-color:#c90019 !important;
+}
+.post .hero__content h1,.post .hero h1,.post .content__title{
+  color:#65101c !important;
+}
+.post > .content,.post .hero,.post .content__footer,.post .content__nav{
+  border-color:#eadadd !important;
+}
