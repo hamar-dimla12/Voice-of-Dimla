@@ -11,6 +11,23 @@
     },
     "items": [
         {
+            "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/koloni-bazar-ncp-moshhal-michil-2026/",
+            "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/koloni-bazar-ncp-moshhal-michil-2026/",
+            "title": "ডিমলার কলোনী বাজারে এনসিপির মশাল মিছিল ও সমাবেশ",
+            "summary": "নীলফামারীর ডিমলার পূর্ব ছাতনাই ইউনিয়নের কলোনী বাজারে মশাল মিছিল ও সমাবেশ করেছে জাতীয় নাগরিক পার্টি (এনসিপি)।",
+            "content_html": "<p>নীলফামারীর ডিমলার পূর্ব ছাতনাই ইউনিয়নের কলোনী বাজারে মশাল মিছিল ও সমাবেশ করেছে জাতীয় নাগরিক পার্টি (এনসিপি)।</p><p>রোববার (২৭ ডিসেম্বর) সন্ধ্যায় ডিমলা উপজেলার পূর্ব ছাতনাই ইউনিয়নের কলোনী বাজার এলাকায় এনসিপির উদ্যোগে মশাল মিছিল ও সমাবেশ অনুষ্ঠিত হয়। বক্তারা দেশের সার্বভৌমত্ব, ভোটাধিকার ও আইনশৃঙ্খলা পরিস্থিতি নিয়ে বক্তব্য দেন।</p><p>তথ্যসূত্র: আরটিভি নিউজ ও বাংলা এডিশন।</p>",
+            "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/website/Voice-of-Dimla-News-Banner.png",
+            "author": {
+                "name": "Voice of Dimla Desk"
+            },
+            "tags": [
+                "ডিমলা",
+                "রাজনীতি"
+            ],
+            "date_published": "2026-12-27T22:14:00+06:00",
+            "date_modified": "2026-12-28T16:00:00+06:00"
+        },
+        {
             "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/",
             "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/",
             "title": "xmple0.5",
@@ -20,8 +37,7 @@
             "author": {
                 "name": "Sahed"
             },
-            "tags": [
-            ],
+            "tags": [],
             "date_published": "2026-12-11T13:30:45+06:00",
             "date_modified": "2026-12-11T13:30:45+06:00"
         },
@@ -35,14 +51,14 @@
                 "name": "Sahed"
             },
             "tags": [
-                   "সারাদেশ",
-                   "শিক্ষা",
-                   "রাজনীতি",
-                   "বিনোদন",
-                   "ডিমলা",
-                   "জাতীয়",
-                   "খেলাধুলা",
-                   "আন্তর্জাতিক"
+                "সারাদেশ",
+                "শিক্ষা",
+                "রাজনীতি",
+                "বিনোদন",
+                "ডিমলা",
+                "জাতীয়",
+                "খেলাধুলা",
+                "আন্তর্জাতিক"
             ],
             "date_published": "2026-12-05T19:13:53+06:00",
             "date_modified": "2026-12-05T19:13:53+06:00"
@@ -57,8 +73,7 @@
             "author": {
                 "name": "Sahed"
             },
-            "tags": [
-            ],
+            "tags": [],
             "date_published": "2026-11-29T07:24:55+06:00",
             "date_modified": "2026-11-29T07:27:47+06:00"
         },
@@ -72,7 +87,7 @@
                 "name": "Sahed"
             },
             "tags": [
-                   "ডিমলা"
+                "ডিমলা"
             ],
             "date_published": "2026-11-28T22:26:40+06:00",
             "date_modified": "2026-11-28T22:29:45+06:00"
@@ -88,7 +103,7 @@
                 "name": "Sahed"
             },
             "tags": [
-                   "ডিমলা"
+                "ডিমলা"
             ],
             "date_published": "2026-11-28T21:31:54+06:00",
             "date_modified": "2026-11-28T21:58:56+06:00"
