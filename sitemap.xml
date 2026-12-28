@@ -1,55 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="https://hamar-dimla12.github.io/Voice-of-Dimla/sitemap.xsl"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-<url>
-<loc>https://hamar-dimla12.github.io/Voice-of-Dimla/</loc>
-</url>
-<url>
-<loc>https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/</loc>
-<lastmod>2026-11-28T22:29:45+06:00</lastmod>
-<image:image>
-<image:loc>https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/unnamed.jpg</image:loc>
-<image:title><![CDATA[]]></image:title>
-</image:image>
-<image:image>
-<image:loc>https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/gallery/unnamed-thumbnail.jpg</image:loc>
-<image:title><![CDATA[]]></image:title>
-</image:image>
-</url>
-<url>
-<loc>https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/</loc>
-<lastmod>2026-11-28T21:58:56+06:00</lastmod>
-<image:image>
-<image:loc>https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/Voice-of-Dimla-News-Emblem-1.png</image:loc>
-<image:title><![CDATA[examin]]></image:title>
-</image:image>
-<image:image>
-<image:loc>https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/gallery/Voice-of-Dimla-News-Emblem-1-thumbnail.png</image:loc>
-<image:title><![CDATA[ooooooo]]></image:title>
-</image:image>
-</url>
-<url>
-<loc>https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/</loc>
-<lastmod>2026-11-29T07:27:47+06:00</lastmod>
-<image:image>
-<image:loc>https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/7/Voice-of-Dimla-News-Emblem-1.png</image:loc>
-<image:title><![CDATA[]]></image:title>
-</image:image>
-</url>
-<url>
-<loc>https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/</loc>
-<lastmod>2026-12-05T19:13:53+06:00</lastmod>
-</url>
-<url>
-<loc>https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/</loc>
-<lastmod>2026-12-11T13:30:45+06:00</lastmod>
-<image:image>
-<image:loc>https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed.jpg</image:loc>
-<image:title><![CDATA[]]></image:title>
-</image:image>
-<image:image>
-<image:loc>https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed-2.jpg</image:loc>
-<image:title><![CDATA[]]></image:title>
-</image:image>
-</url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://hamar-dimla12.github.io/Voice-of-Dimla/</loc><lastmod>2026-12-28</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://hamar-dimla12.github.io/Voice-of-Dimla/koloni-bazar-ncp-moshhal-michil-2026/</loc><lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hamar-dimla12.github.io/Voice-of-Dimla/dimlay-krishok-pronodona-2026/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 </urlset>
