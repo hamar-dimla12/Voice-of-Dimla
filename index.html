@@ -93,8 +93,11 @@ document.querySelectorAll('[data-share]').forEach(b=>b.addEventListener('click',
   if (!root) return;
   const esc = s => String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const localPath = url => {
-    try { const u = new URL(url); return u.pathname.replace(/^\\/Voice-of-Dimla\\//,'').replace(/^\\//,'') || './'; }
-    catch(e) { return './'; }
+    try {
+      const u = new URL(url, location.href);
+      const base = '/Voice-of-Dimla/';
+      return u.pathname.startsWith(base) ? u.pathname.slice(base.length) : u.pathname.replace(/^\/+/, '');
+    } catch(e) { return './'; }
   };
   try {
     const response = await fetch('feed.json?updated=' + Date.now(), {cache:'no-store'});
@@ -106,7 +109,7 @@ document.querySelectorAll('[data-share]').forEach(b=>b.addEventListener('click',
     const date = p => p.date_published ? new Date(p.date_published).toLocaleDateString('bn-BD',{day:'numeric',month:'long',year:'numeric'}) : '';
     const image = p => p.image || 'media/website/Voice-of-Dimla-News-Banner.png';
     const category = p => (p.tags && p.tags.length) ? p.tags[0] : 'সর্বশেষ';
-    const summary = p => p.summary || (p.content_text || '').replace(/\\s+/g,' ').slice(0,140);
+    const summary = p => p.summary || (p.content_text || '').replace(/\s+/g,' ').slice(0,140);
     const card = p => '<article class="card"><a href="'+esc(link(p))+'"><img src="'+esc(image(p))+'" alt="'+esc(p.title)+'" loading="lazy"></a><div class="card-copy"><span class="kicker">'+esc(category(p))+'</span><h3><a href="'+esc(link(p))+'">'+esc(p.title)+'</a></h3><p>'+esc(summary(p))+'</p><div class="meta">'+esc(date(p))+'</div><div class="actions"><a class="read" href="'+esc(link(p))+'">বিস্তারিত পড়ুন →</a><button class="share" data-share="'+esc(localPath(link(p)))+'">শেয়ার</button></div></div></article>';
     root.innerHTML = posts.map(card).join('');
     document.querySelectorAll('[data-share]').forEach(b=>{if(b.dataset.shareBound)return;b.dataset.shareBound='1';b.addEventListener('click',async()=>{const url=new URL(b.dataset.share,location.href).href;const card=b.closest('.card,.feature-main');const title=card?.querySelector('h1,h3')?.innerText?.trim()||document.title;const summary=card?.querySelector('p')?.innerText?.trim()||'ভয়েস অব ডিমলায় বিস্তারিত পড়ুন';try{if(navigator.share)await navigator.share({title,text:title+' — '+summary+' | ভয়েস অব ডিমলা',url});else if(navigator.clipboard){await navigator.clipboard.writeText(title+'\\n'+summary+'\\n'+url);b.textContent='লেখা ও লিংক কপি হয়েছে';}else{prompt('এই লেখাসহ লিংকটি কপি করুন',title+'\\n'+summary+'\\n'+url);}}catch(e){}});});
