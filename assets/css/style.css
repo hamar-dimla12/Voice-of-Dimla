@@ -141,3 +141,19 @@ button,.button,.btn,[type=submit],.pagination a.is-active{
 .post > .content,.post .hero,.post .content__footer,.post .content__nav{
   border-color:#eadadd !important;
 }
+
+
+/* SITE-WIDE RED THEME OVERRIDE */
+:root{--color:#c90019!important;--vod-red:#c90019!important;--vod-blue:#c90019!important;--primary:#c90019!important;--accent:#c90019!important;--link-color:#c90019!important;--link-color-hover:#980014!important;--page-bg:#f7f4f4!important}
+html,body{background:#f7f4f4!important}
+.top,.top.js-header,header.top,.navbar,.navbar__menu,nav,.vod-menu,.breaking-bar,.breaking,.topline{background:#c90019!important}
+.navbar a,.navbar__menu a,nav a,.vod-menu a,.breaking-bar,.topline{color:#fff!important}
+.navbar a:hover,nav a:hover,.vod-menu a:hover{background:#980014!important}
+.breaking-label,.breaking b{background:#790010!important;color:#fff!important}
+.section-head{border-color:#c90019!important}
+a,.kicker,.read,.feed__date,.feed__author,.content__meta a{color:#c90019!important}
+button,.button,.btn,[type=submit],.feed__readmore,.readmore{background:#c90019!important;border-color:#c90019!important;color:#fff!important}
+button:hover,.btn:hover,[type=submit]:hover,.feed__readmore:hover,.readmore:hover{background:#980014!important}
+footer,.footer,.site-footer{background:#790010!important;color:#fff!important}
+footer a,.footer a,.site-footer a{color:#fff!important}
+.post .hero__content h1,.post .hero h1,.post .content__title{color:#65101c!important}
