@@ -1,8 +1,81 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Voice of Dimla</title><description>ডিমলা ও দেশের সর্বশেষ সংবাদ</description><link>https://hamar-dimla12.github.io/Voice-of-Dimla</link><language>bn-BD</language><lastBuildDate>Wed, 30 Dec 2026 16:27:34 GMT</lastBuildDate><item><title>ডিমলায় জন্ম নিবন্ধনে অতিরিক্ত টাকা নেওয়ার অভিযোগ</title><link>https://hamar-dimla12.github.io/Voice-of-Dimla/dimlay-jonmo-nibondhon-otirikto-fee-2026/</link><guid isPermaLink="true">https://hamar-dimla12.github.io/Voice-of-Dimla/dimlay-jonmo-nibondhon-otirikto-fee-2026/</guid><description>টেপাখড়িবাড়ী ইউনিয়ন পরিষদে জন্ম নিবন্ধন সেবায় অতিরিক্ত টাকা নেওয়ার অভিযোগ; তদন্তের আশ্বাস ইউএনওর।</description><category>ডিমলা</category><category>জনদুর্ভোগ</category><pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate><enclosure url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/dimla-birth-registration.svg" type="image/jpeg" length="0"/></item>
-<item><title>ডিমলার কলোনী বাজারে এনসিপির মশাল মিছিল ও সমাবেশ</title><link>https://hamar-dimla12.github.io/Voice-of-Dimla/koloni-bazar-ncp-moshhal-michil-2026/</link><guid isPermaLink="true">https://hamar-dimla12.github.io/Voice-of-Dimla/koloni-bazar-ncp-moshhal-michil-2026/</guid><description>নীলফামারীর ডিমলার পূর্ব ছাতনাই ইউনিয়নের কলোনী বাজারে মশাল মিছিল ও সমাবেশ করেছে জাতীয় নাগরিক পার্টি (এনসিপি)।</description><category>ডিমলা</category><category>রাজনীতি</category><pubDate>Sun, 27 Dec 2026 16:14:00 GMT</pubDate><enclosure url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/website/Voice-of-Dimla-News-Banner.png" type="image/jpeg" length="0"/></item>
-<item><title>xmple0.5</title><link>https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/</link><guid isPermaLink="true">https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/</guid><description>this is a xmpl</description><pubDate>Fri, 11 Dec 2026 07:30:45 GMT</pubDate><enclosure url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed.jpg" type="image/jpeg" length="0"/></item>
-<item><title>PORIKKHAMULOKK-0.4</title><link>https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/</link><guid isPermaLink="true">https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/</guid><description>🗣ASSALAMUWAIKUM followers.</description><category>সারাদেশ</category><category>শিক্ষা</category><category>রাজনীতি</category><category>বিনোদন</category><category>ডিমলা</category><category>জাতীয়</category><category>খেলাধুলা</category><category>আন্তর্জাতিক</category><pubDate>Sat, 05 Dec 2026 13:13:53 GMT</pubDate></item>
-<item><title>Porikkhamulok 3.0</title><link>https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/</link><guid isPermaLink="true">https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/</guid><description>Eta ekta porikkhamulok posst voice of dimlar</description><pubDate>Sun, 29 Nov 2026 01:24:55 GMT</pubDate><enclosure url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/7/Voice-of-Dimla-News-Emblem-1.png" type="image/jpeg" length="0"/></item>
-<item><title>dimla,bijoy chattor</title><link>https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/</link><guid isPermaLink="true">https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/</guid><description></description><category>ডিমলা</category><pubDate>Sat, 28 Nov 2026 16:26:40 GMT</pubDate><enclosure url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/unnamed.jpg" type="image/jpeg" length="0"/></item>
-<item><title>ei muhurte post</title><link>https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/</link><guid isPermaLink="true">https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/</guid><description>porikkhamulok 3 12345</description><category>ডিমলা</category><pubDate>Sat, 28 Nov 2026 15:31:54 GMT</pubDate><enclosure url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/Voice-of-Dimla-News-Emblem-1.png" type="image/jpeg" length="0"/></item></channel></rss>
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Voice of Dimla</title>
+    <description>ডিমলা ও দেশের সর্বশেষ সংবাদ</description>
+    <link>https://hamar-dimla12.github.io/Voice-of-Dimla</link>
+    <language>bn-BD</language>
+    <lastBuildDate>Wed, 30 Dec 2026 17:01:02 +0000</lastBuildDate>
+    <item>
+      <title>ডিমলার তিস্তায় অবৈধ পাথর উত্তোলনের অভিযোগ, ঝুঁকিতে নদীভাঙন ও তীররক্ষা বাঁধ</title>
+      <link>https://hamar-dimla12.github.io/Voice-of-Dimla/dimla-teesta-obaidho-pathor-uttolon-2026/</link>
+      <guid isPermaLink="true">https://hamar-dimla12.github.io/Voice-of-Dimla/dimla-teesta-obaidho-pathor-uttolon-2026/</guid>
+      <description>তিস্তা ব্যারাজের উজানে প্রায় ১০ কিলোমিটার এলাকায় অবৈধভাবে পাথর উত্তোলনের অভিযোগ করেছেন স্থানীয়রা। নদীর তলদেশ, তীররক্ষা বাঁধ, বসতভিটা ও কৃষিজমি নিয়ে উদ্বেগ।</description>
+      <category>ডিমলা, তিস্তা, পরিবেশ</category>
+      <pubDate>Wed, 30 Dec 2026 22:45:00 +0600</pubDate>
+      <enclosure url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/teesta-stone-extraction-illustration.svg" type="image/svg" length="0" />
+    </item>
+    <item>
+      <title>ডিমলায় জন্ম নিবন্ধনে অতিরিক্ত টাকা নেওয়ার অভিযোগ</title>
+      <link>https://hamar-dimla12.github.io/Voice-of-Dimla/dimlay-jonmo-nibondhon-otirikto-fee-2026/</link>
+      <guid isPermaLink="true">https://hamar-dimla12.github.io/Voice-of-Dimla/dimlay-jonmo-nibondhon-otirikto-fee-2026/</guid>
+      <description>টেপাখড়িবাড়ী ইউনিয়ন পরিষদে জন্ম নিবন্ধন সেবায় অতিরিক্ত টাকা নেওয়ার অভিযোগ; তদন্তের আশ্বাস ইউএনওর।</description>
+      <category>ডিমলা, জনদুর্ভোগ</category>
+      <pubDate>Wed, 30 Dec 2026 21:00:00 +0600</pubDate>
+      <enclosure url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/dimla-birth-registration.svg" type="image/svg" length="0" />
+    </item>
+    <item>
+      <title>ডিমলার কলোনী বাজারে এনসিপির মশাল মিছিল ও সমাবেশ</title>
+      <link>https://hamar-dimla12.github.io/Voice-of-Dimla/koloni-bazar-ncp-moshhal-michil-2026/</link>
+      <guid isPermaLink="true">https://hamar-dimla12.github.io/Voice-of-Dimla/koloni-bazar-ncp-moshhal-michil-2026/</guid>
+      <description>নীলফামারীর ডিমলার পূর্ব ছাতনাই ইউনিয়নের কলোনী বাজারে মশাল মিছিল ও সমাবেশ করেছে জাতীয় নাগরিক পার্টি (এনসিপি)।</description>
+      <category>ডিমলা, রাজনীতি</category>
+      <pubDate>Sun, 27 Dec 2026 22:14:00 +0600</pubDate>
+      <enclosure url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/website/Voice-of-Dimla-News-Banner.png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>xmple0.5</title>
+      <link>https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/</link>
+      <guid isPermaLink="true">https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/</guid>
+      <description>this is a xmpl</description>
+      <category />
+      <pubDate>Fri, 11 Dec 2026 13:30:45 +0600</pubDate>
+      <enclosure url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed.jpg" type="image/jpg" length="0" />
+    </item>
+    <item>
+      <title>PORIKKHAMULOKK-0.4</title>
+      <link>https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/</link>
+      <guid isPermaLink="true">https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/</guid>
+      <description>🗣ASSALAMUWAIKUM followers.</description>
+      <category>সারাদেশ, শিক্ষা, রাজনীতি, বিনোদন, ডিমলা, জাতীয়, খেলাধুলা, আন্তর্জাতিক</category>
+      <pubDate>Sat, 05 Dec 2026 19:13:53 +0600</pubDate>
+    </item>
+    <item>
+      <title>Porikkhamulok 3.0</title>
+      <link>https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/</link>
+      <guid isPermaLink="true">https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/</guid>
+      <description>Eta ekta porikkhamulok posst voice of dimlar</description>
+      <category />
+      <pubDate>Sun, 29 Nov 2026 07:24:55 +0600</pubDate>
+      <enclosure url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/7/Voice-of-Dimla-News-Emblem-1.png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>dimla,bijoy chattor</title>
+      <link>https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/</link>
+      <guid isPermaLink="true">https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/</guid>
+      <description />
+      <category>ডিমলা</category>
+      <pubDate>Sat, 28 Nov 2026 22:26:40 +0600</pubDate>
+      <enclosure url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/unnamed.jpg" type="image/jpg" length="0" />
+    </item>
+    <item>
+      <title>ei muhurte post</title>
+      <link>https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/</link>
+      <guid isPermaLink="true">https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/</guid>
+      <description>porikkhamulok 3 12345</description>
+      <category>ডিমলা</category>
+      <pubDate>Sat, 28 Nov 2026 21:31:54 +0600</pubDate>
+      <enclosure url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/Voice-of-Dimla-News-Emblem-1.png" type="image/png" length="0" />
+    </item>
+  </channel>
+</rss>
