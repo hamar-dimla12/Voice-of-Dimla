@@ -1,112 +1,129 @@
 {
-    "version": "https://jsonfeed.org/version/1",
-    "title": "Voice of Dimla",
-    "description": "",
-    "home_page_url": "https://hamar-dimla12.github.io/Voice-of-Dimla",
-    "feed_url": "https://hamar-dimla12.github.io/Voice-of-Dimla/feed.json",
-    "user_comment": "",
-    "icon": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/website/Voice-of-Dimla-News-Banner.png",
-    "author": {
-        "name": "Sahed"
+  "version": "https://jsonfeed.org/version/1",
+  "title": "Voice of Dimla",
+  "description": "",
+  "home_page_url": "https://hamar-dimla12.github.io/Voice-of-Dimla",
+  "feed_url": "https://hamar-dimla12.github.io/Voice-of-Dimla/feed.json",
+  "user_comment": "",
+  "icon": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/website/Voice-of-Dimla-News-Banner.png",
+  "author": {
+    "name": "Sahed"
+  },
+  "items": [
+    {
+      "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/dimlay-jonmo-nibondhon-otirikto-fee-2026/",
+      "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/dimlay-jonmo-nibondhon-otirikto-fee-2026/",
+      "title": "ডিমলায় জন্ম নিবন্ধনে অতিরিক্ত টাকা নেওয়ার অভিযোগ",
+      "summary": "টেপাখড়িবাড়ী ইউনিয়ন পরিষদে জন্ম নিবন্ধন সেবায় অতিরিক্ত টাকা নেওয়ার অভিযোগ; তদন্তের আশ্বাস ইউএনওর।",
+      "content_html": "<p>নীলফামারীর ডিমলা উপজেলার ৯ নম্বর টেপাখড়িবাড়ী ইউনিয়ন পরিষদে জন্ম নিবন্ধন সেবা নিতে গিয়ে সরকারি নির্ধারিত ফির চেয়ে বেশি টাকা দিতে হচ্ছে বলে অভিযোগ করেছেন স্থানীয় বাসিন্দারা।</p><p>স্বদেশ প্রতিদিনের ৩০ ডিসেম্বর প্রকাশিত প্রতিবেদন অনুযায়ী, আবেদন ফি বাবদ ৫০ টাকা এবং জন্ম নিবন্ধনের জন্য ১২০ টাকা—সব মিলিয়ে ১৭০ টাকা পর্যন্ত নেওয়ার অভিযোগ উঠেছে।</p><p>ইউএনও মো. ইমরানুজ্জামান জানিয়েছেন, অভিযোগের প্রমাণ পাওয়া গেলে তদন্ত সাপেক্ষে আইনানুগ ব্যবস্থা নেওয়া হবে।</p><p>তথ্যসূত্র: <a href=\"https://www.swadeshpratidin.com/news/140883\">স্বদেশ প্রতিদিন, ৩০ ডিসেম্বর ২০২৬</a>। অভিযোগটি তদন্তসাপেক্ষ।</p>",
+      "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/dimla-birth-registration.svg",
+      "author": {
+        "name": "Voice of Dimla Desk"
+      },
+      "tags": [
+        "ডিমলা",
+        "জনদুর্ভোগ"
+      ],
+      "date_published": "2026-12-30T21:00:00+06:00",
+      "date_modified": "2026-12-30T21:00:00+06:00"
     },
-    "items": [
-        {
-            "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/koloni-bazar-ncp-moshhal-michil-2026/",
-            "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/koloni-bazar-ncp-moshhal-michil-2026/",
-            "title": "ডিমলার কলোনী বাজারে এনসিপির মশাল মিছিল ও সমাবেশ",
-            "summary": "নীলফামারীর ডিমলার পূর্ব ছাতনাই ইউনিয়নের কলোনী বাজারে মশাল মিছিল ও সমাবেশ করেছে জাতীয় নাগরিক পার্টি (এনসিপি)।",
-            "content_html": "<p>নীলফামারীর ডিমলার পূর্ব ছাতনাই ইউনিয়নের কলোনী বাজারে মশাল মিছিল ও সমাবেশ করেছে জাতীয় নাগরিক পার্টি (এনসিপি)।</p><p>রোববার (২৭ ডিসেম্বর) সন্ধ্যায় ডিমলা উপজেলার পূর্ব ছাতনাই ইউনিয়নের কলোনী বাজার এলাকায় এনসিপির উদ্যোগে মশাল মিছিল ও সমাবেশ অনুষ্ঠিত হয়। বক্তারা দেশের সার্বভৌমত্ব, ভোটাধিকার ও আইনশৃঙ্খলা পরিস্থিতি নিয়ে বক্তব্য দেন।</p><p>তথ্যসূত্র: আরটিভি নিউজ ও বাংলা এডিশন।</p>",
-            "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/website/Voice-of-Dimla-News-Banner.png",
-            "author": {
-                "name": "Voice of Dimla Desk"
-            },
-            "tags": [
-                "ডিমলা",
-                "রাজনীতি"
-            ],
-            "date_published": "2026-12-27T22:14:00+06:00",
-            "date_modified": "2026-12-28T16:00:00+06:00"
-        },
-        {
-            "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/",
-            "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/",
-            "title": "xmple0.5",
-            "summary": "this is a xmpl",
-            "content_html": "<p>this is a xmpl<figure class=\"post__image\"><img loading=\"lazy\"  style=\"font-size: inherit;\" src=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed-2.jpg\" alt=\"\" width=\"281\" height=\"211\" sizes=\"(max-width: 1920px) 100vw, 1920px\" srcset=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-xs.jpg 640w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-sm.jpg 768w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-md.jpg 1024w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-lg.jpg 1366w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-xl.jpg 1600w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-2xl.jpg 1920w\"></figure>",
-            "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed.jpg",
-            "author": {
-                "name": "Sahed"
-            },
-            "tags": [],
-            "date_published": "2026-12-11T13:30:45+06:00",
-            "date_modified": "2026-12-11T13:30:45+06:00"
-        },
-        {
-            "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/",
-            "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/",
-            "title": "PORIKKHAMULOKK-0.4",
-            "summary": "🗣ASSALAMUWAIKUM followers.",
-            "content_html": "<p>🗣<span style=\"color: rgb(241, 196, 15);\">ASSALAMUWAIKUM</span> followers.</p>",
-            "author": {
-                "name": "Sahed"
-            },
-            "tags": [
-                "সারাদেশ",
-                "শিক্ষা",
-                "রাজনীতি",
-                "বিনোদন",
-                "ডিমলা",
-                "জাতীয়",
-                "খেলাধুলা",
-                "আন্তর্জাতিক"
-            ],
-            "date_published": "2026-12-05T19:13:53+06:00",
-            "date_modified": "2026-12-05T19:13:53+06:00"
-        },
-        {
-            "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/",
-            "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/",
-            "title": "Porikkhamulok 3.0",
-            "summary": "Eta ekta porikkhamulok posst voice of dimlar",
-            "content_html": "<p>Eta ekta porikkhamulok posst voice of dimlar</p>",
-            "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/7/Voice-of-Dimla-News-Emblem-1.png",
-            "author": {
-                "name": "Sahed"
-            },
-            "tags": [],
-            "date_published": "2026-11-29T07:24:55+06:00",
-            "date_modified": "2026-11-29T07:27:47+06:00"
-        },
-        {
-            "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/",
-            "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/",
-            "title": "dimla,bijoy chattor",
-            "content_html": "\n<div class=\"gallery-wrapper gallery-wrapper--wide\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"3\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/gallery/unnamed.jpg\" data-size=\"192x144\"><img loading=\"lazy\" src=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/gallery/unnamed-thumbnail.jpg\" alt=\"\" width=\"192\" height=\"144\"></a>\n<figcaption>bbbbb</figcaption>\n</figure>\n</div></div>",
-            "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/unnamed.jpg",
-            "author": {
-                "name": "Sahed"
-            },
-            "tags": [
-                "ডিমলা"
-            ],
-            "date_published": "2026-11-28T22:26:40+06:00",
-            "date_modified": "2026-11-28T22:29:45+06:00"
-        },
-        {
-            "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/",
-            "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/",
-            "title": "ei muhurte post",
-            "summary": "porikkhamulok 3 12345",
-            "content_html": "<p>porikkhamulok 3</p>\n<div class=\"gallery-wrapper gallery-wrapper--wide\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"1\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/gallery/Voice-of-Dimla-News-Emblem-1.png\" data-size=\"1254x1254\"><img loading=\"lazy\" src=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/gallery/Voice-of-Dimla-News-Emblem-1-thumbnail.png\" alt=\"ooooooo\" width=\"720\" height=\"720\"></a>\n<figcaption>12345</figcaption>\n</figure>\n</div></div>",
-            "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/Voice-of-Dimla-News-Emblem-1.png",
-            "author": {
-                "name": "Sahed"
-            },
-            "tags": [
-                "ডিমলা"
-            ],
-            "date_published": "2026-11-28T21:31:54+06:00",
-            "date_modified": "2026-11-28T21:58:56+06:00"
-        }
-    ]
+    {
+      "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/koloni-bazar-ncp-moshhal-michil-2026/",
+      "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/koloni-bazar-ncp-moshhal-michil-2026/",
+      "title": "ডিমলার কলোনী বাজারে এনসিপির মশাল মিছিল ও সমাবেশ",
+      "summary": "নীলফামারীর ডিমলার পূর্ব ছাতনাই ইউনিয়নের কলোনী বাজারে মশাল মিছিল ও সমাবেশ করেছে জাতীয় নাগরিক পার্টি (এনসিপি)।",
+      "content_html": "<p>নীলফামারীর ডিমলার পূর্ব ছাতনাই ইউনিয়নের কলোনী বাজারে মশাল মিছিল ও সমাবেশ করেছে জাতীয় নাগরিক পার্টি (এনসিপি)।</p><p>রোববার (২৭ ডিসেম্বর) সন্ধ্যায় ডিমলা উপজেলার পূর্ব ছাতনাই ইউনিয়নের কলোনী বাজার এলাকায় এনসিপির উদ্যোগে মশাল মিছিল ও সমাবেশ অনুষ্ঠিত হয়। বক্তারা দেশের সার্বভৌমত্ব, ভোটাধিকার ও আইনশৃঙ্খলা পরিস্থিতি নিয়ে বক্তব্য দেন।</p><p>তথ্যসূত্র: আরটিভি নিউজ ও বাংলা এডিশন।</p>",
+      "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/website/Voice-of-Dimla-News-Banner.png",
+      "author": {
+        "name": "Voice of Dimla Desk"
+      },
+      "tags": [
+        "ডিমলা",
+        "রাজনীতি"
+      ],
+      "date_published": "2026-12-27T22:14:00+06:00",
+      "date_modified": "2026-12-28T16:00:00+06:00"
+    },
+    {
+      "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/",
+      "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/",
+      "title": "xmple0.5",
+      "summary": "this is a xmpl",
+      "content_html": "<p>this is a xmpl<figure class=\"post__image\"><img loading=\"lazy\"  style=\"font-size: inherit;\" src=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed-2.jpg\" alt=\"\" width=\"281\" height=\"211\" sizes=\"(max-width: 1920px) 100vw, 1920px\" srcset=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-xs.jpg 640w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-sm.jpg 768w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-md.jpg 1024w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-lg.jpg 1366w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-xl.jpg 1600w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-2xl.jpg 1920w\"></figure>",
+      "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed.jpg",
+      "author": {
+        "name": "Sahed"
+      },
+      "tags": [],
+      "date_published": "2026-12-11T13:30:45+06:00",
+      "date_modified": "2026-12-11T13:30:45+06:00"
+    },
+    {
+      "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/",
+      "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/",
+      "title": "PORIKKHAMULOKK-0.4",
+      "summary": "🗣ASSALAMUWAIKUM followers.",
+      "content_html": "<p>🗣<span style=\"color: rgb(241, 196, 15);\">ASSALAMUWAIKUM</span> followers.</p>",
+      "author": {
+        "name": "Sahed"
+      },
+      "tags": [
+        "সারাদেশ",
+        "শিক্ষা",
+        "রাজনীতি",
+        "বিনোদন",
+        "ডিমলা",
+        "জাতীয়",
+        "খেলাধুলা",
+        "আন্তর্জাতিক"
+      ],
+      "date_published": "2026-12-05T19:13:53+06:00",
+      "date_modified": "2026-12-05T19:13:53+06:00"
+    },
+    {
+      "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/",
+      "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/",
+      "title": "Porikkhamulok 3.0",
+      "summary": "Eta ekta porikkhamulok posst voice of dimlar",
+      "content_html": "<p>Eta ekta porikkhamulok posst voice of dimlar</p>",
+      "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/7/Voice-of-Dimla-News-Emblem-1.png",
+      "author": {
+        "name": "Sahed"
+      },
+      "tags": [],
+      "date_published": "2026-11-29T07:24:55+06:00",
+      "date_modified": "2026-11-29T07:27:47+06:00"
+    },
+    {
+      "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/",
+      "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/",
+      "title": "dimla,bijoy chattor",
+      "content_html": "\n<div class=\"gallery-wrapper gallery-wrapper--wide\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"3\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/gallery/unnamed.jpg\" data-size=\"192x144\"><img loading=\"lazy\" src=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/gallery/unnamed-thumbnail.jpg\" alt=\"\" width=\"192\" height=\"144\"></a>\n<figcaption>bbbbb</figcaption>\n</figure>\n</div></div>",
+      "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/unnamed.jpg",
+      "author": {
+        "name": "Sahed"
+      },
+      "tags": [
+        "ডিমলা"
+      ],
+      "date_published": "2026-11-28T22:26:40+06:00",
+      "date_modified": "2026-11-28T22:29:45+06:00"
+    },
+    {
+      "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/",
+      "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/",
+      "title": "ei muhurte post",
+      "summary": "porikkhamulok 3 12345",
+      "content_html": "<p>porikkhamulok 3</p>\n<div class=\"gallery-wrapper gallery-wrapper--wide\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"1\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/gallery/Voice-of-Dimla-News-Emblem-1.png\" data-size=\"1254x1254\"><img loading=\"lazy\" src=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/gallery/Voice-of-Dimla-News-Emblem-1-thumbnail.png\" alt=\"ooooooo\" width=\"720\" height=\"720\"></a>\n<figcaption>12345</figcaption>\n</figure>\n</div></div>",
+      "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/Voice-of-Dimla-News-Emblem-1.png",
+      "author": {
+        "name": "Sahed"
+      },
+      "tags": [
+        "ডিমলা"
+      ],
+      "date_published": "2026-11-28T21:31:54+06:00",
+      "date_modified": "2026-11-28T21:58:56+06:00"
+    }
+  ]
 }
