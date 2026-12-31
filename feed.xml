@@ -1,150 +1,128 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Voice of Dimla</title>
-    <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/feed.xml" rel="self" />
+    <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/feed.json" rel="self" />
     <link href="https://hamar-dimla12.github.io/Voice-of-Dimla" />
-    <updated>2026-12-21T17:39:00+06:00</updated>
-    <author>
-        <name>Sahed</name>
-    </author>
+    <updated>2026-12-31T08:53:00+06:00</updated>
+    <author><name>Sahed</name></author>
     <id>https://hamar-dimla12.github.io/Voice-of-Dimla</id>
-
-
     <entry>
-        <title>ডিমলায় ৭৭৫ কৃষক পাচ্ছেন বিনামূল্যে বোরো ধানের বীজ ও সার</title>
-        <author><name>ভয়েস অব ডিমলা ডেস্ক</name></author>
-        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/dimlay-krishok-pronodona-2026/"/>
-        <id>https://hamar-dimla12.github.io/Voice-of-Dimla/dimlay-krishok-pronodona-2026/</id>
-        <category term="ডিমলা"/>
-        <updated>2026-12-21T17:39:00+06:00</updated>
-        <summary type="html"><![CDATA[কৃষি প্রণোদনা কর্মসূচির আওতায় ডিমলার ৭৭৫ কৃষক পাচ্ছেন বোরো ধানের বীজ ও সার।]]></summary>
-        <content type="html"><![CDATA[<p>২০২৬-২৭ অর্থবছরের রবি মৌসুমে ডিমলার ৭৭৫ কৃষকের মাঝে ৫ কেজি বোরো ধানের বীজ, ১০ কেজি ডিএপি সার ও ১০ কেজি এমওপি সার বিতরণ করা হচ্ছে। সূত্র: Daily Bangla Sky, ২১ ডিসেম্বর ২০২৬।</p>]]></content>
+        <title>স্কুলে পুনঃভর্তির নামে সেশন চার্জ আদায় করা যাবে না: হাইকোর্টের পূর্ণাঙ্গ আদেশ প্রকাশ</title>
+        <author><name>Voice of Dimla Desk</name></author>
+        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/school-session-charge-hc-full-order-2026/" />
+        <id>https://hamar-dimla12.github.io/Voice-of-Dimla/school-session-charge-hc-full-order-2026/</id>
+        <category term="শিক্ষা" />
+        <category term="সারাদেশ" />
+        <category term="হাইকোর্ট" />
+        <media:content url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/school-session-charge-hc.svg" medium="image" />
+        <updated>2026-12-31T08:53:00+06:00</updated>
+        <summary type="html"><![CDATA[একই প্রতিষ্ঠানে পরবর্তী শ্রেণিতে উত্তীর্ণ নিয়মিত শিক্ষার্থীদের কাছ থেকে পুনঃভর্তির নামে সেশন চার্জ আদায় আপাতত বন্ধ; পূর্ণাঙ্গ আদেশ প্রকাশের পর মন্ত্রণালয়ে পাঠানো হয়েছে।]]></summary>
+        <content type="html"><![CDATA[<p>একই প্রতিষ্ঠানে পরবর্তী শ্রেণিতে উত্তীর্ণ নিয়মিত শিক্ষার্থীদের কাছ থেকে পুনঃভর্তির নামে সেশন চার্জ আদায় করা যাবে না—এ বিষয়ে হাইকোর্টের পূর্ণাঙ্গ আদেশ প্রকাশ হয়েছে।</p><p>গত ২৮ ডিসেম্বর হাইকোর্ট বেঞ্চ আদেশ দেন। ২০২৭ শিক্ষাবর্ষের ভর্তি নীতিমালার ১১.২ ও ১১.৩ ধারার বৈধতা নিয়ে রুল জারি হয়েছে। রুলের চূড়ান্ত নিষ্পত্তি পরবর্তী শুনানিতে হবে।</p><p>তথ্যসূত্র: <a href="https://www.jagonews24.com/law-courts/news/1195563">জাগো নিউজ</a>; <a href="https://bangla.bdnews24.com/bangladesh/h155m5caos">বিডিনিউজ টোয়েন্টিফোর</a>।</p>]]></content>
+    </entry>
+    <entry>
+        <title>ডিমলার তিস্তায় অবৈধ পাথর উত্তোলনের অভিযোগ, ঝুঁকিতে নদীভাঙন ও তীররক্ষা বাঁধ</title>
+        <author><name>Voice of Dimla Desk</name></author>
+        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/dimla-teesta-obaidho-pathor-uttolon-2026/" />
+        <id>https://hamar-dimla12.github.io/Voice-of-Dimla/dimla-teesta-obaidho-pathor-uttolon-2026/</id>
+        <category term="ডিমলা" />
+        <category term="তিস্তা" />
+        <category term="পরিবেশ" />
+        <media:content url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/teesta-stone-extraction-illustration.svg" medium="image" />
+        <updated>2026-12-30T22:45:00+06:00</updated>
+        <summary type="html"><![CDATA[তিস্তা ব্যারাজের উজানে প্রায় ১০ কিলোমিটার এলাকায় অবৈধভাবে পাথর উত্তোলনের অভিযোগ করেছেন স্থানীয়রা। নদীর তলদেশ, তীররক্ষা বাঁধ, বসতভিটা ও কৃষিজমি নিয়ে উদ্বেগ।]]></summary>
+        <content type="html"><![CDATA[<p>তিস্তা ব্যারাজের উজানে প্রায় ১০ কিলোমিটার এলাকায় অবৈধভাবে পাথর উত্তোলনের অভিযোগ করেছেন স্থানীয়রা। নদীর তলদেশ, তীররক্ষা বাঁধ, বসতভিটা ও কৃষিজমি নিয়ে উদ্বেগ।</p><p>স্বদেশ প্রতিদিনের ৩০ ডিসেম্বরের প্রতিবেদন অনুযায়ী, স্থানীয়রা তিস্তা ব্যারাজের উজানে পাথর উত্তোলন ও নদী-তীরের ঝুঁকি নিয়ে অভিযোগ করেছেন। ডিমলা উপজেলা প্রশাসন অভিযান এবং নৌ-পুলিশ তদন্তের আশ্বাস দিয়েছে বলে প্রতিবেদনে উল্লেখ রয়েছে।</p><p><strong>তথ্যসূত্র:</strong> <a href="https://www.swadeshpratidin.com/news/140881">স্বদেশ প্রতিদিন, ৩০ ডিসেম্বর ২০২৬</a>। অভিযোগগুলো তদন্তসাপেক্ষ। ছবিটি প্রতীকী।</p>]]></content>
+    </entry>
+    <entry>
+        <title>ডিমলায় জন্ম নিবন্ধনে অতিরিক্ত টাকা নেওয়ার অভিযোগ</title>
+        <author><name>Voice of Dimla Desk</name></author>
+        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/dimlay-jonmo-nibondhon-otirikto-fee-2026/" />
+        <id>https://hamar-dimla12.github.io/Voice-of-Dimla/dimlay-jonmo-nibondhon-otirikto-fee-2026/</id>
+        <category term="ডিমলা" />
+        <category term="জনদুর্ভোগ" />
+        <media:content url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/dimla-birth-registration.svg" medium="image" />
+        <updated>2026-12-30T21:00:00+06:00</updated>
+        <summary type="html"><![CDATA[টেপাখড়িবাড়ী ইউনিয়ন পরিষদে জন্ম নিবন্ধন সেবায় অতিরিক্ত টাকা নেওয়ার অভিযোগ; তদন্তের আশ্বাস ইউএনওর।]]></summary>
+        <content type="html"><![CDATA[<p>নীলফামারীর ডিমলা উপজেলার ৯ নম্বর টেপাখড়িবাড়ী ইউনিয়ন পরিষদে জন্ম নিবন্ধন সেবা নিতে গিয়ে সরকারি নির্ধারিত ফির চেয়ে বেশি টাকা দিতে হচ্ছে বলে অভিযোগ করেছেন স্থানীয় বাসিন্দারা।</p><p>স্বদেশ প্রতিদিনের ৩০ ডিসেম্বর প্রকাশিত প্রতিবেদন অনুযায়ী, আবেদন ফি বাবদ ৫০ টাকা এবং জন্ম নিবন্ধনের জন্য ১২০ টাকা—সব মিলিয়ে ১৭০ টাকা পর্যন্ত নেওয়ার অভিযোগ উঠেছে।</p><p>ইউএনও মো. ইমরানুজ্জামান জানিয়েছেন, অভিযোগের প্রমাণ পাওয়া গেলে তদন্ত সাপেক্ষে আইনানুগ ব্যবস্থা নেওয়া হবে।</p><p>তথ্যসূত্র: <a href="https://www.swadeshpratidin.com/news/140883">স্বদেশ প্রতিদিন, ৩০ ডিসেম্বর ২০২৬</a>। অভিযোগটি তদন্তসাপেক্ষ।</p>]]></content>
+    </entry>
+    <entry>
+        <title>ডিমলার কলোনী বাজারে এনসিপির মশাল মিছিল ও সমাবেশ</title>
+        <author><name>Voice of Dimla Desk</name></author>
+        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/koloni-bazar-ncp-moshhal-michil-2026/" />
+        <id>https://hamar-dimla12.github.io/Voice-of-Dimla/koloni-bazar-ncp-moshhal-michil-2026/</id>
+        <category term="ডিমলা" />
+        <category term="রাজনীতি" />
+        <media:content url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/website/Voice-of-Dimla-News-Banner.png" medium="image" />
+        <updated>2026-12-28T16:00:00+06:00</updated>
+        <summary type="html"><![CDATA[নীলফামারীর ডিমলার পূর্ব ছাতনাই ইউনিয়নের কলোনী বাজারে মশাল মিছিল ও সমাবেশ করেছে জাতীয় নাগরিক পার্টি (এনসিপি)।]]></summary>
+        <content type="html"><![CDATA[<p>নীলফামারীর ডিমলার পূর্ব ছাতনাই ইউনিয়নের কলোনী বাজারে মশাল মিছিল ও সমাবেশ করেছে জাতীয় নাগরিক পার্টি (এনসিপি)।</p><p>রোববার (২৭ ডিসেম্বর) সন্ধ্যায় ডিমলা উপজেলার পূর্ব ছাতনাই ইউনিয়নের কলোনী বাজার এলাকায় এনসিপির উদ্যোগে মশাল মিছিল ও সমাবেশ অনুষ্ঠিত হয়। বক্তারা দেশের সার্বভৌমত্ব, ভোটাধিকার ও আইনশৃঙ্খলা পরিস্থিতি নিয়ে বক্তব্য দেন।</p><p>তথ্যসূত্র: আরটিভি নিউজ ও বাংলা এডিশন।</p>]]></content>
     </entry>
     <entry>
         <title>xmple0.5</title>
-        <author>
-            <name>Sahed</name>
-        </author>
-        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/"/>
+        <author><name>Sahed</name></author>
+        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/" />
         <id>https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/</id>
         <media:content url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed.jpg" medium="image" />
-
         <updated>2026-12-11T13:30:45+06:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed.jpg" alt="" />
-                    this is a xmpl
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed.jpg" class="type:primaryImage" alt="" /></p>
-                <p>this is a xmpl<figure class="post__image"><img loading="lazy"  style="font-size: inherit;" src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed-2.jpg" alt="" width="281" height="211" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-xs.jpg 640w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-sm.jpg 768w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-md.jpg 1024w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-lg.jpg 1366w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-xl.jpg 1600w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-2xl.jpg 1920w"></figure>
-            ]]>
-        </content>
+        <summary type="html"><![CDATA[this is a xmpl]]></summary>
+        <content type="html"><![CDATA[<p>this is a xmpl<figure class="post__image"><img loading="lazy"  style="font-size: inherit;" src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed-2.jpg" alt="" width="281" height="211" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-xs.jpg 640w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-sm.jpg 768w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-md.jpg 1024w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-lg.jpg 1366w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-xl.jpg 1600w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-2xl.jpg 1920w"></figure>]]></content>
     </entry>
     <entry>
         <title>PORIKKHAMULOKK-0.4</title>
-        <author>
-            <name>Sahed</name>
-        </author>
-        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/"/>
+        <author><name>Sahed</name></author>
+        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/" />
         <id>https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/</id>
-            <category term="সারাদেশ"/>
-            <category term="শিক্ষা"/>
-            <category term="রাজনীতি"/>
-            <category term="বিনোদন"/>
-            <category term="ডিমলা"/>
-            <category term="জাতীয়"/>
-            <category term="খেলাধুলা"/>
-            <category term="আন্তর্জাতিক"/>
-
+        <category term="সারাদেশ" />
+        <category term="শিক্ষা" />
+        <category term="রাজনীতি" />
+        <category term="বিনোদন" />
+        <category term="ডিমলা" />
+        <category term="জাতীয়" />
+        <category term="খেলাধুলা" />
+        <category term="আন্তর্জাতিক" />
         <updated>2026-12-05T19:13:53+06:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    🗣ASSALAMUWAIKUM followers.
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <p>🗣<span style="color: rgb(241, 196, 15);">ASSALAMUWAIKUM</span> followers.</p>
-            ]]>
-        </content>
+        <summary type="html"><![CDATA[🗣ASSALAMUWAIKUM followers.]]></summary>
+        <content type="html"><![CDATA[<p>🗣<span style="color: rgb(241, 196, 15);">ASSALAMUWAIKUM</span> followers.</p>]]></content>
     </entry>
     <entry>
         <title>Porikkhamulok 3.0</title>
-        <author>
-            <name>Sahed</name>
-        </author>
-        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/"/>
+        <author><name>Sahed</name></author>
+        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/" />
         <id>https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/</id>
         <media:content url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/7/Voice-of-Dimla-News-Emblem-1.png" medium="image" />
-
-        <updated>2026-11-29T07:24:55+06:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/7/Voice-of-Dimla-News-Emblem-1.png" alt="" />
-                    Eta ekta porikkhamulok posst voice of dimlar
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/7/Voice-of-Dimla-News-Emblem-1.png" class="type:primaryImage" alt="" /></p>
-                <p>Eta ekta porikkhamulok posst voice of dimlar</p>
-            ]]>
-        </content>
+        <updated>2026-11-29T07:27:47+06:00</updated>
+        <summary type="html"><![CDATA[Eta ekta porikkhamulok posst voice of dimlar]]></summary>
+        <content type="html"><![CDATA[<p>Eta ekta porikkhamulok posst voice of dimlar</p>]]></content>
     </entry>
     <entry>
         <title>dimla,bijoy chattor</title>
-        <author>
-            <name>Sahed</name>
-        </author>
-        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/"/>
+        <author><name>Sahed</name></author>
+        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/" />
         <id>https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/</id>
+        <category term="ডিমলা" />
         <media:content url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/unnamed.jpg" medium="image" />
-            <category term="ডিমলা"/>
-
-        <updated>2026-11-28T22:26:40+06:00</updated>
-            <summary></summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/unnamed.jpg" class="type:primaryImage" alt="" /></p>
-                
+        <updated>2026-11-28T22:29:45+06:00</updated>
+        <summary type="html"><![CDATA[]]></summary>
+        <content type="html"><![CDATA[
 <div class="gallery-wrapper gallery-wrapper--wide"><div class="gallery" data-translation="Add images" data-columns="3" data-is-empty="false">
 <figure class="gallery__item"><a href="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/gallery/unnamed.jpg" data-size="192x144"><img loading="lazy" src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/gallery/unnamed-thumbnail.jpg" alt="" width="192" height="144"></a>
 <figcaption>bbbbb</figcaption>
 </figure>
-</div></div>
-            ]]>
-        </content>
+</div></div>]]></content>
     </entry>
     <entry>
         <title>ei muhurte post</title>
-        <author>
-            <name>Sahed</name>
-        </author>
-        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/"/>
+        <author><name>Sahed</name></author>
+        <link href="https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/" />
         <id>https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/</id>
+        <category term="ডিমলা" />
         <media:content url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/Voice-of-Dimla-News-Emblem-1.png" medium="image" />
-            <category term="ডিমলা"/>
-
-        <updated>2026-11-28T21:31:54+06:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/Voice-of-Dimla-News-Emblem-1.png" alt="examin" />
-                    porikkhamulok 3 12345
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/Voice-of-Dimla-News-Emblem-1.png" class="type:primaryImage" alt="examin" /></p>
-                <p>porikkhamulok 3</p>
+        <updated>2026-11-28T21:58:56+06:00</updated>
+        <summary type="html"><![CDATA[porikkhamulok 3 12345]]></summary>
+        <content type="html"><![CDATA[<p>porikkhamulok 3</p>
 <div class="gallery-wrapper gallery-wrapper--wide"><div class="gallery" data-translation="Add images" data-columns="1" data-is-empty="false">
 <figure class="gallery__item"><a href="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/gallery/Voice-of-Dimla-News-Emblem-1.png" data-size="1254x1254"><img loading="lazy" src="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/gallery/Voice-of-Dimla-News-Emblem-1-thumbnail.png" alt="ooooooo" width="720" height="720"></a>
 <figcaption>12345</figcaption>
 </figure>
-</div></div>
-            ]]>
-        </content>
+</div></div>]]></content>
     </entry>
 </feed>
