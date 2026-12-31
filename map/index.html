@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#075b43"><meta name="description" content="বাংলাদেশের অফলাইন ম্যাপ ও GPS লোকেশন">
+<link rel="manifest" href="manifest.webmanifest">
+<title>বাংলাদেশ লাইভ ম্যাপ</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Noto Sans Bengali",sans-serif;background:#f2f6f3;color:#15251d}
+header{background:#075b43;color:white;padding:18px 16px 16px}h1{font-size:22px;margin:0}header p{margin:5px 0 0;font-size:13px;opacity:.88}
+main{max-width:760px;margin:auto;padding:14px}.panel{background:white;border-radius:16px;padding:14px;margin-bottom:13px;box-shadow:0 3px 14px #1232}
+.map{height:430px;position:relative;border-radius:13px;overflow:hidden;background:linear-gradient(135deg,#e3f0e8,#d4e8df);border:1px solid #c8ddd0}
+.map svg{width:100%;height:100%}.country{fill:#77b98a;stroke:#236e4d;stroke-width:2.5}.river{fill:none;stroke:#83c7e4;stroke-width:3;opacity:.8}
+#you{display:none;position:absolute;width:18px;height:18px;border-radius:50%;background:#e52b3b;border:3px solid white;box-shadow:0 0 0 7px #e52b3b33;transform:translate(-50%,-50%);z-index:2}
+#you.active{display:block}.mapnote{position:absolute;bottom:9px;left:9px;background:#ffffffdf;padding:5px 9px;border-radius:8px;font-size:11px}
+button{border:0;border-radius:11px;background:#08734f;color:white;font-weight:700;font-size:15px;padding:12px 14px;cursor:pointer}button.secondary{background:#e6f2eb;color:#075b43}button:disabled{opacity:.55}
+.row{display:flex;gap:9px;flex-wrap:wrap}.row button{flex:1}.status{font-size:13px;color:#54655c;margin:10px 2px 0;min-height:20px}
+input{width:100%;padding:12px;border:1px solid #d5e1d9;border-radius:10px;font-size:15px;margin:5px 0 10px}
+ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:7px}li{padding:9px;background:#f1f7f3;border-radius:8px;font-size:14px}
+small{color:#617168}.foot{font-size:12px;color:#64746b;line-height:1.6}
+</style></head>
+<body>
+<header><h1>🇧🇩 বাংলাদেশ লাইভ ম্যাপ</h1><p>অফলাইন ম্যাপ ভিউ · GPS লোকেশন</p></header>
+<main>
+<section class="panel">
+<div class="map" id="map">
+<svg viewBox="0 0 360 430" role="img" aria-label="বাংলাদেশের মানচিত্রের প্রাথমিক রূপরেখা">
+<defs><pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-width=".8" opacity=".7"/></pattern></defs>
+<rect width="360" height="430" fill="url(#g)"/>
+<path class="river" d="M120 0 Q130 70 170 105 T180 200 T240 300 T280 430 M30 160 Q100 180 150 160 T260 190 T360 175"/>
+<path class="country" d="M103 22 L142 31 157 53 188 59 203 82 225 89 236 115 260 126 272 151 259 173 279 193 268 218 290 244 274 268 285 296 264 321 256 355 233 379 222 411 202 404 190 378 171 363 161 338 140 325 130 299 111 282 100 256 82 241 77 211 62 194 73 171 63 148 82 128 79 99 94 78 86 54 Z"/>
+<path d="M92 108 Q150 125 211 111 M74 178 Q150 190 268 170 M95 245 Q165 240 278 251 M133 302 Q190 285 266 303 M158 348 Q205 335 250 351" fill="none" stroke="#e8fff0" stroke-width="1.4" opacity=".9"/>
+<text x="178" y="217" text-anchor="middle" fill="#164f37" font-size="17" font-weight="700">বাংলাদেশ</text>
+<text x="178" y="237" text-anchor="middle" fill="#286447" font-size="10">প্রাথমিক রূপরেখা</text>
+</svg>
+<div id="you"></div><div class="mapnote">GPS চালু করলে এখানে অবস্থান চিহ্নিত হবে</div>
+</div>
+<div class="row" style="margin-top:12px"><button id="locate">◎ আমার অবস্থান দেখাও</button><button class="secondary" id="reset">ম্যাপ রিসেট</button></div>
+<div class="status" id="status" aria-live="polite">লোকেশন দেখাতে ফোনের Location permission দিন।</div>
+</section>
+<section class="panel">
+<h3 style="margin:0 0 5px">জেলা খুঁজুন</h3><input id="search" placeholder="জেলার নাম লিখুন..." autocomplete="off">
+<ul id="districts"></ul>
+</section>
+<section class="panel foot">
+<strong>অফলাইন ব্যবহার:</strong> প্রথমবার অ্যাপটি ইন্টারনেট দিয়ে খুলে হোম স্ক্রিনে ইনস্টল করুন। এরপর এই অ্যাপের ফাইল ও রূপরেখা অফলাইনে খুলবে। GPS লোকেশন ফোনের GPS ব্যবহার করে; লোকেশন নির্ণয়ের নির্ভুলতা ফোন ও পরিবেশের ওপর নির্ভর করে। এই প্রাথমিক সংস্করণে জেলার সীমানা ও রাস্তার বিস্তারিত স্তর এখনো যুক্ত হয়নি।
+</section>
+</main>
+<script>
+const names=["ঢাকা","গাজীপুর","নারায়ণগঞ্জ","নরসিংদী","মুন্সীগঞ্জ","মানিকগঞ্জ","টাঙ্গাইল","কিশোরগঞ্জ","ফরিদপুর","রাজবাড়ী","গোপালগঞ্জ","মাদারীপুর","শরীয়তপুর","চট্টগ্রাম","কক্সবাজার","কুমিল্লা","ফেনী","নোয়াখালী","লক্ষ্মীপুর","চাঁদপুর","ব্রাহ্মণবাড়িয়া","রাঙামাটি","খাগড়াছড়ি","বান্দরবান","রাজশাহী","নাটোর","নওগাঁ","চাঁপাইনবাবগঞ্জ","পাবনা","সিরাজগঞ্জ","বগুড়া","জয়পুরহাট","রংপুর","দিনাজপুর","নীলফামারী","লালমনিরহাট","কুড়িগ্রাম","গাইবান্ধা","ঠাকুরগাঁও","পঞ্চগড়","খুলনা","বাগেরহাট","সাতক্ষীরা","যশোর","ঝিনাইদহ","মাগুরা","নড়াইল","কুষ্টিয়া","চুয়াডাঙ্গা","মেহেরপুর","বরিশাল","ভোলা","পটুয়াখালী","পিরোজপুর","বরগুনা","ঝালকাঠি","সিলেট","মৌলভীবাজার","হবিগঞ্জ","সুনামগঞ্জ","ময়মনসিংহ","জামালপুর","শেরপুর","নেত্রকোণা"];
+const list=document.getElementById('districts'), search=document.getElementById('search');
+function render(){const q=search.value.trim();list.innerHTML=names.filter(n=>n.includes(q)).map(n=>'<li>'+n+'</li>').join('')||'<li>কোনো জেলা পাওয়া যায়নি</li>'}
+search.addEventListener('input',render);render();
+const status=document.getElementById('status'), pin=document.getElementById('you'), map=document.getElementById('map');
+document.getElementById('locate').addEventListener('click',()=>{
+ if(!navigator.geolocation){status.textContent='এই ব্রাউজারে GPS সমর্থন নেই।';return}
+ status.textContent='লোকেশন খোঁজা হচ্ছে…';
+ navigator.geolocation.getCurrentPosition(pos=>{
+  const {latitude,longitude,accuracy}=pos.coords;
+  // Map the Bangladesh bounding area into the schematic display.
+  const x=Math.max(8,Math.min(92,(longitude-88.0)/(92.8-88.0)*100));
+  const y=Math.max(8,Math.min(92,(26.7-latitude)/(26.7-20.5)*100));
+  pin.style.left=x+'%';pin.style.top=y+'%';pin.classList.add('active');
+  status.textContent='GPS: '+latitude.toFixed(5)+', '+longitude.toFixed(5)+' · নির্ভুলতা প্রায় '+Math.round(accuracy)+' মিটার।';
+ },err=>{status.textContent=err.code===1?'লোকেশন অনুমতি দেওয়া হয়নি। ফোনের Settings থেকে Location permission চালু করুন।':'লোকেশন পাওয়া যায়নি। GPS চালু করে আবার চেষ্টা করুন।'},{enableHighAccuracy:true,timeout:15000,maximumAge:5000});
+});
+document.getElementById('reset').addEventListener('click',()=>{pin.classList.remove('active');status.textContent='ম্যাপ রিসেট হয়েছে।'});
+if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+</script></body></html>
