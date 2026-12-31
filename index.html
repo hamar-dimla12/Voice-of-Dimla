@@ -64,10 +64,10 @@ body.dark{background:#171114;color:#f4e9eb}body.dark .brand,body.dark .feature-m
 <div class="topline"><div class="wrap"><span>ডিমলা, নীলফামারী</span><span>সত্য ও নির্ভরযোগ্য সংবাদ</span></div></div>
 <header class="brand"><div class="wrap brand-row"><a href="./" aria-label="Voice of Dimla home"><img src="media/website/Voice-of-Dimla-News-Banner.png" alt="ভয়েস অব ডিমলা"></a><div class="tagline">আপনার এলাকার খবর, আপনারই কণ্ঠস্বর</div></div></header>
 <nav aria-label="প্রধান মেনু"><div class="wrap">
-<a href="./">প্রচ্ছদ</a><a href="tags/ddimlaa/">ডিমলা</a><a href="tags/raajniiti/">রাজনীতি</a><a href="tags/saaraadesh/">সারাদেশ</a><a href="tags/khelaadhulaa/">খেলাধুলা</a><a href="tags/binodn/">বিনোদন</a><a href="tags/shikssaa/">শিক্ষা</a><a href="search.html">খুঁজুন</a>
+<a href="./">প্রচ্ছদ</a><a href="tags/ddimlaa/">ডিমলা</a><a href="tags/raajniiti/">রাজনীতি</a><a href="tags/saaraadesh/">সারাদেশ</a><a href="tags/khelaadhulaa/">খেলাধুলা</a><a href="tags/binodn/">বিনোদন</a><a href="tags/shikssaa/">শিক্ষা</a><a href="search.html">খুঁজুন</a><a href="#news-gallery">গ্যালারি</a>
 </div></nav>
 <div class="breaking"><div class="wrap"><b>স্বাগতম</b><span>ভয়েস অব ডিমলা — ডিমলা ও দেশের খবর জানতে আমাদের সঙ্গেই থাকুন।</span></div></div>
-<div class="feature-tools wrap"><button class="tool-btn" id="themeToggle" type="button" aria-pressed="false">🌙 ডার্ক মোড</button></div><section class="weather-panel wrap" aria-label="ডিমলার আবহাওয়া"><h2>🌤️ ডিমলার আজকের আবহাওয়া</h2><div id="dimlaWeather" class="weather-data">আবহাওয়ার তথ্য লোড হচ্ছে…</div><small>তথ্য: Open-Meteo · অবস্থান: ডিমলা, নীলফামারী</small></section><section class="gallery-panel wrap"><h2>📷 খবরের ছবির গ্যালারি</h2><div class="gallery-grid" id="newsGallery"><p>ছবি লোড হচ্ছে…</p></div></section>
+<div class="feature-tools wrap"><button class="tool-btn" id="themeToggle" type="button" aria-pressed="false">🌙 ডার্ক মোড</button></div><section class="weather-panel wrap" aria-label="ডিমলার আবহাওয়া"><h2>🌤️ ডিমলার আজকের আবহাওয়া</h2><div id="dimlaWeather" class="weather-data">আবহাওয়ার তথ্য লোড হচ্ছে…</div><small>তথ্য: Open-Meteo · অবস্থান: ডিমলা, নীলফামারী</small></section>
 <main class="wrap">
 <div class="section-head"><h2>সর্বশেষ সংবাদ</h2><small>Latest Updates</small></div>
 <section class="feature">
@@ -93,6 +93,7 @@ body.dark{background:#171114;color:#f4e9eb}body.dark .brand,body.dark .feature-m
 <article class="card"><a href="ei-muhurte-post/"><img src="media/posts/5/Voice-of-Dimla-News-Emblem-1.png" alt="এই মুহূর্তে পোস্ট" loading="lazy"></a><div class="card-copy"><span class="kicker">ডিমলা</span><h3><a href="ei-muhurte-post/">ei muhurte post</a></h3><p>porikkhamulok 3</p><div class="meta">২৮ নভেম্বর ২০২৬</div><div class="actions"><a class="read" href="ei-muhurte-post/">বিস্তারিত পড়ুন →</a><button class="share" data-share="ei-muhurte-post/">শেয়ার</button></div></div></article>
 </section>
 </main>
+<section class="gallery-panel wrap" id="news-gallery"><h2>📷 খবরের ছবির গ্যালারি</h2><div class="gallery-grid" id="newsGallery"><p>ছবি লোড হচ্ছে…</p></div></section>
 <footer><div class="wrap"><span>© Voice of Dimla — সর্বস্বত্ব সংরক্ষিত</span><span>সম্পাদকীয় যোগাযোগ: Voice of Dimla</span></div></footer>
 <script>
 document.getElementById('filter').addEventListener('input',function(){const q=this.value.toLocaleLowerCase();document.querySelectorAll('#news .card').forEach(c=>c.hidden=!c.innerText.toLocaleLowerCase().includes(q));});
