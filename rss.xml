@@ -2,10 +2,10 @@
 <rss version="2.0">
   <channel>
     <title>Voice of Dimla</title>
-    <description>ডিমলা ও দেশের সর্বশেষ সংবাদ</description>
+    <description>ডিমলা, নীলফামারী ও দেশের সর্বশেষ সংবাদ — ভয়েস অব ডিমলা।</description>
     <link>https://hamar-dimla12.github.io/Voice-of-Dimla</link>
     <language>bn-BD</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:54:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:07:53 +0000</lastBuildDate>
     <item>
       <title>বিরোধ ও মামলা কাটিয়ে বুড়িতিস্তা নদীর পুনঃখনন শুরু</title>
       <link>https://hamar-dimla12.github.io/Voice-of-Dimla/buri-tista-punorkhonon-2027/</link>
@@ -74,7 +74,7 @@
       <link>https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/</link>
       <guid isPermaLink="true">https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/</guid>
       <description>🗣ASSALAMUWAIKUM followers.</description>
-      <category>সারাদেশ, শিক্ষা, রাজনীতি, বিনোদন, ডিমলা, জাতীয়, খেলাধুলা, আন্তর্জাতিক</category>
+      <category />
       <pubDate>Sat, 05 Dec 2026 19:13:00 +0600</pubDate>
       <enclosure url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/website/unnamed.jpg" type="image/jpg" length="0" />
     </item>
@@ -92,7 +92,7 @@
       <link>https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/</link>
       <guid isPermaLink="true">https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/</guid>
       <description />
-      <category>ডিমলা</category>
+      <category />
       <pubDate>Sat, 28 Nov 2026 22:26:00 +0600</pubDate>
       <enclosure url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/unnamed.jpg" type="image/jpg" length="0" />
     </item>
@@ -101,7 +101,7 @@
       <link>https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/</link>
       <guid isPermaLink="true">https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/</guid>
       <description>porikkhamulok 3 12345</description>
-      <category>ডিমলা</category>
+      <category />
       <pubDate>Sat, 28 Nov 2026 21:31:00 +0600</pubDate>
       <enclosure url="https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/Voice-of-Dimla-News-Emblem-1.png" type="image/png" length="0" />
     </item>
