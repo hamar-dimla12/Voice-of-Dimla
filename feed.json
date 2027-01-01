@@ -1,7 +1,7 @@
 {
   "version": "https://jsonfeed.org/version/1",
   "title": "Voice of Dimla",
-  "description": "",
+  "description": "ডিমলা, নীলফামারী ও দেশের সর্বশেষ সংবাদ — ভয়েস অব ডিমলা।",
   "home_page_url": "https://hamar-dimla12.github.io/Voice-of-Dimla",
   "feed_url": "https://hamar-dimla12.github.io/Voice-of-Dimla/feed.json",
   "user_comment": "",
@@ -113,88 +113,6 @@
       ],
       "date_published": "2026-12-27T22:14:00+06:00",
       "date_modified": "2026-12-28T16:00:00+06:00"
-    },
-    {
-      "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/",
-      "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/xmple05/",
-      "title": "xmple0.5",
-      "summary": "this is a xmpl",
-      "content_html": "<p>this is a xmpl<figure class=\"post__image\"><img loading=\"lazy\"  style=\"font-size: inherit;\" src=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed-2.jpg\" alt=\"\" width=\"281\" height=\"211\" sizes=\"(max-width: 1920px) 100vw, 1920px\" srcset=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-xs.jpg 640w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-sm.jpg 768w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-md.jpg 1024w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-lg.jpg 1366w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-xl.jpg 1600w ,https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/responsive/unnamed-2-2xl.jpg 1920w\"></figure>",
-      "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/9/unnamed.jpg",
-      "author": {
-        "name": "Sahed"
-      },
-      "tags": [],
-      "date_published": "2026-12-11T13:30+06:00",
-      "date_modified": "2026-12-11T13:30+06:00"
-    },
-    {
-      "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/",
-      "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulokk-04/",
-      "title": "PORIKKHAMULOKK-0.4",
-      "summary": "🗣ASSALAMUWAIKUM followers.",
-      "content_html": "<p>🗣<span style=\"color: rgb(241, 196, 15);\">ASSALAMUWAIKUM</span> followers.</p>",
-      "author": {
-        "name": "Sahed"
-      },
-      "tags": [
-        "সারাদেশ",
-        "শিক্ষা",
-        "রাজনীতি",
-        "বিনোদন",
-        "ডিমলা",
-        "জাতীয়",
-        "খেলাধুলা",
-        "আন্তর্জাতিক"
-      ],
-      "date_published": "2026-12-05T19:13+06:00",
-      "date_modified": "2026-12-05T19:13+06:00",
-      "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/website/unnamed.jpg"
-    },
-    {
-      "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/",
-      "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/porikkhamulok-30/",
-      "title": "Porikkhamulok 3.0",
-      "summary": "Eta ekta porikkhamulok posst voice of dimlar",
-      "content_html": "<p>Eta ekta porikkhamulok posst voice of dimlar</p>",
-      "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/7/Voice-of-Dimla-News-Emblem-1.png",
-      "author": {
-        "name": "Sahed"
-      },
-      "tags": [],
-      "date_published": "2026-11-29T07:24+06:00",
-      "date_modified": "2026-11-29T07:27+06:00"
-    },
-    {
-      "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/",
-      "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/dimlabijoy-chattor/",
-      "title": "dimla,bijoy chattor",
-      "content_html": "\n<div class=\"gallery-wrapper gallery-wrapper--wide\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"3\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/gallery/unnamed.jpg\" data-size=\"192x144\"><img loading=\"lazy\" src=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/gallery/unnamed-thumbnail.jpg\" alt=\"\" width=\"192\" height=\"144\"></a>\n<figcaption>bbbbb</figcaption>\n</figure>\n</div></div>",
-      "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/6/unnamed.jpg",
-      "author": {
-        "name": "Sahed"
-      },
-      "tags": [
-        "ডিমলা"
-      ],
-      "date_published": "2026-11-28T22:26+06:00",
-      "date_modified": "2026-11-28T22:29+06:00"
-    },
-    {
-      "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/",
-      "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/ei-muhurte-post/",
-      "title": "ei muhurte post",
-      "summary": "porikkhamulok 3 12345",
-      "content_html": "<p>porikkhamulok 3</p>\n<div class=\"gallery-wrapper gallery-wrapper--wide\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"1\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/gallery/Voice-of-Dimla-News-Emblem-1.png\" data-size=\"1254x1254\"><img loading=\"lazy\" src=\"https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/gallery/Voice-of-Dimla-News-Emblem-1-thumbnail.png\" alt=\"ooooooo\" width=\"720\" height=\"720\"></a>\n<figcaption>12345</figcaption>\n</figure>\n</div></div>",
-      "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/5/Voice-of-Dimla-News-Emblem-1.png",
-      "author": {
-        "name": "Sahed"
-      },
-      "tags": [
-        "ডিমলা"
-      ],
-      "date_published": "2026-11-28T21:31+06:00",
-      "date_modified": "2026-11-28T21:58+06:00"
     },
     {
       "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/dimlay-krishok-pronodona-2026/",
