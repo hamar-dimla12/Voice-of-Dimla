@@ -11,6 +11,11 @@ on:
 permissions:
   contents: write
 
+# Prevent overlapping feed runs from racing while committing rss.xml.
+concurrency:
+  group: voice-of-dimla-feed-update
+  cancel-in-progress: false
+
 jobs:
   build-rss:
     runs-on: ubuntu-latest
