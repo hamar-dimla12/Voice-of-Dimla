@@ -34,7 +34,9 @@ jobs:
               "version":"https://jsonfeed.org/version/1", "title":"Voice of Dimla",
               "home_page_url":base, "feed_url":base+"feed.json", "items":[]
           }
+          excluded_slugs = {"xmple05", "porikkhamulokk-04", "porikkhamulok-30", "dimlabijoy-chattor", "ei-muhurte-post"}
           existing = {p.get("url") or p.get("id"): p for p in data.get("items", [])}
+          existing = {u:p for u,p in existing.items() if not any(u.endswith("/"+slug+"/") for slug in excluded_slugs)}
 
           class MetaParser(HTMLParser):
               def __init__(self):
@@ -55,7 +57,7 @@ jobs:
                       self.in_json=False
 
           for page in Path(".").glob("*/index.html"):
-              if page.parent.name in {"tags","authors","assets","media","android-app"}: continue
+              if page.parent.name in {"tags","authors","assets","media","android-app"} or page.parent.name in excluded_slugs: continue
               parser=MetaParser()
               try: parser.feed(page.read_text(encoding="utf-8"))
               except Exception: continue
@@ -122,15 +124,40 @@ jobs:
           Path("rss.xml").write_bytes(ET.tostring(root,encoding="utf-8",xml_declaration=True))
           PY
 
-      - name: Commit updated feeds
+      - name: Generate sitemap from published news
         run: |
-          if git diff --quiet -- feed.json rss.xml; then
+          python3 - <<'PY'
+          import json, xml.etree.ElementTree as ET
+          from pathlib import Path
+          data=json.loads(Path("feed.json").read_text(encoding="utf-8"))
+          ns="http://www.sitemaps.org/schemas/sitemap/0.9"
+          ET.register_namespace("",ns)
+          root=ET.Element(f"{{{ns}}}urlset")
+          base="https://hamar-dimla12.github.io/Voice-of-Dimla/"
+          def add_url(loc,lastmod=None,priority="0.9",freq="weekly"):
+              node=ET.SubElement(root,f"{{{ns}}}url")
+              ET.SubElement(node,f"{{{ns}}}loc").text=loc
+              if lastmod: ET.SubElement(node,f"{{{ns}}}lastmod").text=lastmod[:10]
+              ET.SubElement(node,f"{{{ns}}}changefreq").text=freq
+              ET.SubElement(node,f"{{{ns}}}priority").text=priority
+          add_url(base,priority="1.0",freq="hourly")
+          for post in data.get("items",[]):
+              url=post.get("url") or post.get("id")
+              if url: add_url(url,post.get("date_modified") or post.get("date_published"),"0.9","daily")
+          ET.indent(root,space="  ")
+          Path("sitemap.xml").write_bytes(ET.tostring(root,encoding="utf-8",xml_declaration=True))
+          print("Sitemap refreshed from",len(data.get("items",[])),"published articles")
+          PY
+
+      - name: Commit updated feeds and sitemap
+        run: |
+          if git diff --quiet -- feed.json rss.xml sitemap.xml; then
             echo "Feeds are already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add feed.json rss.xml
+          git add feed.json rss.xml sitemap.xml
           git commit -m "Update homepage news feed"
           git pull --rebase origin main
           git push
