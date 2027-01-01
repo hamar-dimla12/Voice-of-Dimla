@@ -11,6 +11,23 @@
   },
   "items": [
     {
+      "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/dimla-weather-2027-01-01/",
+      "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/dimla-weather-2027-01-01/",
+      "title": "ডিমলায় আজ আবছা রোদ, সকালে তাপমাত্রা ১৩ ডিগ্রি",
+      "summary": "১ জানুয়ারি ২০২৭ সকালে ডিমলায় তাপমাত্রা ১৩°C। আজ সর্বোচ্চ ২৪°C, সর্বনিম্ন ১০°C; বৃষ্টির সম্ভাবনা ১ শতাংশ।",
+      "content_html": "<p>নতুন বছরের প্রথম দিন শুক্রবার সকালে ডিমলায় তাপমাত্রা প্রায় ১৩ ডিগ্রি সেলসিয়াস। সকাল ৮টা ২৮ মিনিটের লাইভ আবহাওয়া তথ্যে আকাশে আবছা রোদের কথা জানানো হয়েছে।</p><p>আজ দিনের সর্বোচ্চ তাপমাত্রা ২৪°C এবং সর্বনিম্ন ১০°C হতে পারে। বৃষ্টির সম্ভাবনা প্রায় ১ শতাংশ।</p>",
+      "image": "https://hamar-dimla12.github.io/Voice-of-Dimla/media/posts/dimla-weather-2027-01-01.svg",
+      "author": {
+        "name": "Voice of Dimla Desk"
+      },
+      "tags": [
+        "ডিমলা",
+        "আবহাওয়া"
+      ],
+      "date_published": "2027-01-01T08:28:00+06:00",
+      "date_modified": "2027-01-01T08:28:00+06:00"
+    },
+    {
       "id": "https://hamar-dimla12.github.io/Voice-of-Dimla/school-session-charge-hc-full-order-2026/",
       "url": "https://hamar-dimla12.github.io/Voice-of-Dimla/school-session-charge-hc-full-order-2026/",
       "title": "একই প্রতিষ্ঠানে পরের শ্রেণিতে উঠলে সেশন চার্জ আদায় স্থগিত: হাইকোর্ট",
