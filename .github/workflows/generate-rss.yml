@@ -164,5 +164,11 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add feed.json rss.xml sitemap.xml
           git commit -m "Update homepage news feed"
-          git pull --rebase origin main
+          # If another queued run updated generated files first, keep the
+          # newest upstream feed/sitemap versions instead of failing on RSS conflicts.
+          git fetch origin main
+          git rebase -X ours origin/main || {
+            git rebase --abort || true
+            git reset --hard origin/main
+          }
           git push
