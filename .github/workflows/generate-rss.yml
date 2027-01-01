@@ -83,7 +83,7 @@ jobs:
               existing[url]=item
 
           data["items"]=sorted(existing.values(),key=lambda p:p.get("date_published") or "",reverse=True)
-          feed_path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+          feed_path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+ "\n",encoding="utf-8")
           print("Homepage feed updated with",len(data["items"]),"articles")
           PY
 
